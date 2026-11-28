@@ -31,17 +31,6 @@ function shuffle2(array) {
   return result;
 }
 
-
-const MAINURL = "https://beaconlauncher.online/" //change this (or delete it) if you're forking, this is for checking if the site is on tor
-var istor = false
-
-if (document.URL != MAINURL) {
-	istor = true
-}
-
-if (istor) {
-	document.getElementById("header13").style.display = "none"
-}
 let musicplaying = false
 
 let gamelink = "./mc/26.3-wasm"
@@ -1122,10 +1111,6 @@ function webedition(){
     resetTabSelected();
     generateprofile(1);
     generatelaunchers(launcher);
-    if (istor) {
-		document.getElementById('header13').style.display = 'none';
-		document.getElementById('header5').style.display = 'none';
-	}
     document.getElementById('game-bg').style.backgroundImage = 'url(./assets/images/web-edition.png)';
     document.getElementById('game-title').src = './assets/images/web-title.png';
     document.getElementById('gameedition').innerHTML = 'EAGLERCRAFT WEB EDITION';
@@ -1145,10 +1130,6 @@ function moddededition(){
     resetTabSelected();
     generateprofile(2);
     generatelaunchers(launcher);
-    if (istor) {
-		document.getElementById('header13').style.display = 'none';
-		document.getElementById('header5').style.display = 'none';
-	}
     document.getElementById('game-bg').style.backgroundImage = 'url(./assets/images/modded-edition.jpg)';
     document.getElementById('game-title').src = './assets/images/modded-title.png';
     document.getElementById('gameedition').innerHTML = 'EAGLERCRAFT MODDED';
@@ -1167,10 +1148,6 @@ function eaglercontrols(){
     resetTabSelected();
     generateprofile(3);
     generatelaunchers(launcher);
-    if (istor) {
-		document.getElementById('header13').style.display = 'none';
-		document.getElementById('header5').style.display = 'none';
-	}
     document.getElementById('game-bg').style.backgroundImage = 'url(./assets/images/controls-edition.jpg)';
     document.getElementById('game-title').src = './assets/images/controls-title.png';
     document.getElementById('gameedition').innerHTML = 'EAGLERCRAFT MOBILE/CONTROLLER';
@@ -1471,13 +1448,11 @@ function cloakpage(href) {
     return '<!DOCTYPE html><html><head><meta charset="UTF-8"><title>Beacon Launcher</title><style>html,body,iframe{margin:0;padding:0;border:0;width:100%;height:100%;overflow:hidden;background:#000}</style></head><body><iframe src="' + href + '" allowfullscreen allow="fullscreen; autoplay; clipboard-write; gamepad"></iframe></body></html>';
 };
 
-async function openmc() {
-	if (!istor) {		
-		if (!localStorage.getItem("notfirstrun")) {
-			await fetch("https://analytics.dutchducksdevelopment.workers.dev/increment", {
-				method: "POST",
-			}).catch(console.error);
-		}
+async function openmc() {		
+	if (!localStorage.getItem("notfirstrun")) {
+		await fetch("https://analytics.dutchducksdevelopment.workers.dev/increment", {
+			method: "POST",
+		}).catch(console.error);
 	}
 	localStorage.setItem("notfirstrun", true)
 	const mode = localStorage.getItem("launchmode") || "same";

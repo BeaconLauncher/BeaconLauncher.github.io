@@ -78,6 +78,7 @@ let customlaunchersnumber = localStorage.getItem("customlaunchersnumber").padSta
 if (customlaunchersnumber > 99) {
     console.log("%cWell.. You found an easter egg. You broke the launcher. Sure I can easily fix it. But this is a rare bug. Report if you found this bug, then I will. -IRV77", "color: red; font-weight: bold; background-color: rgba(0,0,0,0.5); padding: 1vw;");
 };
+document.getElementById("musicbtn").checked = localStorage.getItem("music")
 
 
 async function setstealth() {

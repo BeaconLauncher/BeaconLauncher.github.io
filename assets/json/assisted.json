@@ -19,5 +19,12 @@
        "icon": "./assets/images/icons/reds-controller.png",
        "link": "./mc/1.8.8/?userscript=irv77-eaglerconsole.js",
        "active": true
-    }
+    },
+    {
+		"title": "MCPE",
+		"version": "a0.6.1",
+		"icon": "./assets/images/mc-icons/grass.png",
+		"link": "./mc/MCPE",
+		"active": true
+	}
  ]

@@ -20,6 +20,7 @@
 <hr>
 
  ## Versions
+ __v1.6.3__ - Added a resource pack menu where you can download or upload resource packs <br>
  __v1.6.2__ - Added themes, more open game options and ambient music <br>
  __v1.6.1__ - Added a stats tab <br>
  __v1.6.0__ - Made a proper offline app <br>
@@ -42,7 +43,7 @@
 
 ## Installation
  The easiest way is to just play in your browser<br>
- But you can download the offline app [here](https://github.com/EaglerLauncher/EaglerLauncher.github.io/releases)
+ But you can download the offline app [here](https://github.com/BeaconLauncher/BeaconLauncher.github.io/releases)
 
 <hr>
 
@@ -53,11 +54,13 @@
 
 
 - [x] Add the servers screen
+- [x] Add resource packs screen
 - [x] Add ambient music
 - [x] Add themes
 - [x] Add Credits screen
 - [x] Add Settings screen
 - [x] Rewrite some of the css and js
+- [ ] Clean up code
 - [x] Organize code, and add comments
 - [x] Add a customizable launcher selector
 - [x] Save last played game
@@ -73,23 +76,23 @@
 
 ## Credits
 ### irv77:
-- made the gui for Ampler Launcher, which Beacon Launcher is a fork of
-- made the eaglercraft itself work in Ampler Launcher
+- Made the gui for Ampler Launcher, which Beacon Launcher is a fork of
+- Added some Eaglercraft versions
 
 ### Dutch Ducks Development:
-- forked Ampler Launcher into Beacon Launcher
-- added an offline app
-- added many new clients and modpacks into the launcher
-- added servers screen, downloads screen, and stats screen
+- Forked Ampler Launcher into Beacon Launcher
+- Added an offline app
+- Added many new clients and modpacks into the launcher
+- Added servers screen, downloads screen, resource packs screen and stats screen
 
 ### StarlightGG:
 - Ported settings and themes from gx-launcher
 
 ### TheCreationKing:
-- made the skin editor
+- Made the skin editor
 
 <hr>
 
 ## Domains
 - [beaconlauncher.online](https://beaconlauncher.online) (1 year contract, after 1 year the domain will change) <br>
-- [tor domain](http://w32434d7wcfswwo2zlt36kr5rk6avnxdqofyjfgxzu5nqiqmwodgvnyd.onion/bl) (not 100% up) <br>
+- [Tor domain](http://w32434d7wcfswwo2zlt36kr5rk6avnxdqofyjfgxzu5nqiqmwodgvnyd.onion/bl) (minimal ui but has all versions, not 100% up) <br>

@@ -47,7 +47,7 @@
 
 <hr>
 
-## Features Planned
+## Features Planned <img src="./assets/images/icons/roadmap.png" align="right" width="120px">
 
 <details>
 <summary>Click here to expand feature list</summary>

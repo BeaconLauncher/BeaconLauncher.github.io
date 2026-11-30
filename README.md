@@ -95,4 +95,4 @@
 
 ## Domains
 - [beaconlauncher.online](https://beaconlauncher.online) (1 year contract, after 1 year the domain will change) <br>
-- [Tor domain](http://w32434d7wcfswwo2zlt36kr5rk6avnxdqofyjfgxzu5nqiqmwodgvnyd.onion/bl) (minimal ui but has all versions, not 100% up) <br>
+- [Tor domain](http://w32434d7wcfswwo2zlt36kr5rk6avnxdqofyjfgxzu5nqiqmwodgvnyd.onion/bl/tor) (minimal ui but has all versions, not 100% up) <br>

@@ -14,10 +14,15 @@ function errorNA(text) {
     }, 3200);
 }
 
-function dontForgetThePizza() {
+function dontForgetThePizza(alttext) {
     clearTimeout()
     document.getElementById('sorry').innerHTML = "HEY!"
-    document.getElementById('errortext').innerHTML = "Don't forget the pizza!"
+    if (alttext) {
+		document.getElementById('errortext').innerHTML = alttext
+	}
+	else {
+		document.getElementById('errortext').innerHTML = "Don't forget the pizza!"
+	}
     document.getElementById('naerror').style.display = 'block';
     setTimeout(function(){
         document.getElementById('naerror').classList.add('zoom-out');
@@ -25,7 +30,12 @@ function dontForgetThePizza() {
     setTimeout(function(){
         document.getElementById('naerror').classList.remove('zoom-out');
         document.getElementById('naerror').style.display = 'none';
-        document.getElementById('errortext').innerHTML = "Don't forget the pizza!"
+		if (alttext) {
+			document.getElementById('errortext').innerHTML = alttext
+		}
+		else {
+			document.getElementById('errortext').innerHTML = "Don't forget the pizza!"
+		}
     }, 3200);
 }
 
@@ -62,7 +72,7 @@ let selectedGame3 = localStorage.getItem("assisted");
 let selectedHeader = localStorage.getItem("header");
 
 let stealthname = localStorage.getItem("stealthname")
-if (!stealthname == "") {
+if (stealthname) {
 	document.getElementById("stealthinput").value = stealthname
 }
 else {
@@ -70,7 +80,7 @@ else {
 };
 const stealth = localStorage.getItem("stealth")
 const stealthmodebox = document.getElementById("stealthmode");
-document.getElementById("musicbtn").checked = localStorage.getItem("music")
+document.getElementById("musicbtn").checked = localStorage.getItem("music") === "true"
 if (document.getElementById("musicbtn").checked === true) {
 	document.addEventListener("click", () => {
 		if (!musicplaying) {
@@ -96,7 +106,7 @@ let customlaunchersnumber = localStorage.getItem("customlaunchersnumber").padSta
 if (customlaunchersnumber > 99) {
     console.log("%cWell.. You found an easter egg. You broke the launcher. Sure I can easily fix it. But this is a rare bug. Report if you found this bug, then I will. -IRV77", "color: red; font-weight: bold; background-color: rgba(0,0,0,0.5); padding: 1vw;");
 };
-document.getElementById("musicbtn").checked = localStorage.getItem("music")
+document.getElementById("musicbtn").checked = localStorage.getItem("music") === "true"
 
 
 async function setstealth() {
@@ -240,31 +250,22 @@ function generatelauncheroptions(path, game, gamepath) {
 
 const mods = document.getElementById("modsbox");
 function generatemods() {
-    fetch("./assets/json/mods.json").then((response) => response.json()).then((data) => {
+    fetch("https://gdsexxjdgbkskwxvzcda.supabase.co/rest/v1/mods?select=id%2Cslug%2Ctitle%2Cdescription%2Ccategory%2Cicon%2Cinstalls%2Ccreated_at%2Cupdated_at%2Cpublished_at%2Cauthor_id%2Cauthor%3Aprofiles%21mods_author_id_fkey%28username%2Cavatar_icon%2Cbio%29&status=eq.published&order=published_at.desc&limit=100&apikey=sb_publishable_cIDup8-hLt-7bSfhcttq3g_dHI_tdJQ").then((response) => response.json()).then((data) => {
         data.forEach((mod) => {
             const modoption = document.createElement("div");
             modoption.className = "modoption";
             modoption.addEventListener("click", () => {
-                if (localStorage.getItem(mod.title) === 'true') {
-                    mod.active = false; 
-                    localStorage.setItem(mod.title, mod.active); 
-                    modoption.classList.remove("selected"); 
-                    modslauncher = modslauncher.filter(obj => obj !== mod.link); 
-                    localStorage.setItem("modslauncher", JSON.stringify(modslauncher.filter(obj => obj !== mod.link))); 
-                }
-                else {
-                    mod.active = true; 
-                    localStorage.setItem(mod.title, mod.active); 
-                    modoption.classList.add("selected"); 
-                    modslauncher.push(mod.link); 
-                    localStorage.setItem("modslauncher", JSON.stringify(modslauncher)); 
-				} 
+				dontForgetThePizza("Copying mod code...")
+				fetch(`https://gdsexxjdgbkskwxvzcda.supabase.co/rest/v1/mods?select=import_code&id=eq.${mod.id}&status=eq.published&apikey=sb_publishable_cIDup8-hLt-7bSfhcttq3g_dHI_tdJQ`).then((response) => response.json()).then((data) => {
+					navigator.clipboard.writeText(data[0].import_code)
+					dontForgetThePizza("Mod code copied!")
+				})
             });
             if (localStorage.getItem(mod.title) === 'true') {
                 modoption.classList.add("selected");
             }
             const modoptionimg = document.createElement("img");
-            modoptionimg.src = mod.icon;
+            modoptionimg.src = "./assets/images/mod-icons/" + mod.icon;
 
             const moddetails = document.createElement("div");
             moddetails.className = "moddetails";
@@ -273,7 +274,7 @@ function generatemods() {
             moddetailtitle.innerHTML = mod.title;
             const moddetailauthor = document.createElement("p");
             moddetailauthor.className = "modauthor";
-            moddetailauthor.innerHTML = mod.author;
+            moddetailauthor.innerHTML = mod.author.username;
             const moddetaildesc = document.createElement("p");
             moddetaildesc.innerHTML = mod.description;
 

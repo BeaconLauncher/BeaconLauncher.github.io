@@ -14,6 +14,13 @@
        "link": "./mc/26.2-wasm/"
     },
     {
+       "title": "26.1.2 WASM",
+       "version": "26.1.2-wasm",
+       "type": "wasm",
+       "icon": "./assets/images/mc-icons/tiny-chicken-wasm.png",
+       "link": "./mc/26.1.2-wasm/"
+    },
+    {
        "title": "Eaglercraft 1.21.11",
        "version": "1.21.11-u1",
        "type": "js",

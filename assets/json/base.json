@@ -14,6 +14,13 @@
        "active": true
     },
     {
+       "title": "26.1.2 WASM",
+       "version": "26.1.2-wasm",
+       "icon": "./assets/images/mc-icons/tiny-chicken-wasm.png",
+       "link": "./mc/26.1.2-wasm/",
+       "active": true
+    },
+    {
        "title": "Eaglercraft 1.21.11",
        "version": "1.21.11-u1",
        "icon": "./assets/images/mc-icons/nautilus-armor.png",
@@ -32,6 +39,20 @@
        "version": "1.20.6-pre-wasm",
        "icon": "./assets/images/icons/eaglymc-wasm.png",
        "link": "./mc/1.20.6-wasm/",
+       "active": false
+    },
+    {
+       "title": "Eaglercraft 1.19.4",
+       "version": "1.19.4",
+       "icon": "./assets/images/mc-icons/mangrove-log.png",
+       "link": "./mc/1.19.4/",
+       "active": false
+    },
+    {
+       "title": "Eaglercraft 1.19.4 WASM",
+       "version": "1.19.4-wasm",
+       "icon": "./assets/images/mc-icons/mangrove-log-wasm.png",
+       "link": "./mc/1.19.4-wasm/",
        "active": false
     },
     {

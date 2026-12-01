@@ -1,6 +1,7 @@
 // Not Added Feature
 function errorNA(text) {
     clearTimeout()
+    document.getElementById('sorry').innerHTML = "Sorry!"
     document.getElementById('errortext').innerHTML = "The " + text + " feature hasn't been made yet."
     document.getElementById('naerror').style.display = 'block';
     setTimeout(function(){
@@ -12,6 +13,23 @@ function errorNA(text) {
         document.getElementById('errortext').innerHTML = "This feature hasn't been made yet."
     }, 3200);
 }
+
+function dontForgetThePizza() {
+    clearTimeout()
+    document.getElementById('sorry').innerHTML = "HEY!"
+    document.getElementById('errortext').innerHTML = "Don't forget the pizza!"
+    document.getElementById('naerror').style.display = 'block';
+    setTimeout(function(){
+        document.getElementById('naerror').classList.add('zoom-out');
+    }, 3000);
+    setTimeout(function(){
+        document.getElementById('naerror').classList.remove('zoom-out');
+        document.getElementById('naerror').style.display = 'none';
+        document.getElementById('errortext').innerHTML = "Don't forget the pizza!"
+    }, 3200);
+}
+
+dontForgetThePizza()
 
 function shuffle(array) {
     for (let i = array.length - 1; i > 0; i--) {

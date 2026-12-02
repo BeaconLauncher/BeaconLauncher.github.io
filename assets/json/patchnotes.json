@@ -17,7 +17,7 @@
         "version": "v1.6.3",
         "description": "Added a resource pack menu where you can upload your own packs",
         "date": "November 28th, 2026",
-        "icon": "/sidebar/i-live.png",
+        "icon": "/sidebar/i-packs.png",
         "type": "site",
         "notes": [
             "Added a tab for resource packs where you can download and upload texture packs",

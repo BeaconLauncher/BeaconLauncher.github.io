@@ -262,7 +262,11 @@ function generatelauncheroptions(path, game, gamepath) {
 };
 
 const mods = document.getElementById("modsbox");
-function generatemods() {
+function generaterinth() {
+	document.getElementById("rinthtext").style.display = "block"
+	document.getElementById("modsimg").src = "./assets/images/eaglerinth-title.png"
+	document.getElementById("modstxt").innerHTML = "Eaglerinth mods for 26.2/26.3 Installation."
+	mods.replaceChildren()
     fetch("https://gdsexxjdgbkskwxvzcda.supabase.co/rest/v1/mods?select=id%2Cslug%2Ctitle%2Cdescription%2Ccategory%2Cicon%2Cinstalls%2Ccreated_at%2Cupdated_at%2Cpublished_at%2Cauthor_id%2Cauthor%3Aprofiles%21mods_author_id_fkey%28username%2Cavatar_icon%2Cbio%29&status=eq.published&order=published_at.desc&limit=100&apikey=sb_publishable_cIDup8-hLt-7bSfhcttq3g_dHI_tdJQ").then((response) => response.json()).then((data) => {
         data.forEach((mod) => {
             const modoption = document.createElement("div");
@@ -309,6 +313,60 @@ function generatemods() {
         )
     })
 };
+
+function generatemods() {
+	document.getElementById("rinthtext").style.display = "none"
+	document.getElementById("modsimg").src = "./assets/images/modketplace-title.png"
+	document.getElementById("modstxt").innerHTML = "Community mods for the EaglerForge Installation."
+	mods.replaceChildren()
+    fetch("./assets/json/mods.json").then((response) => response.json()).then((data) => {
+        data.forEach((mod) => {
+            const modoption = document.createElement("div");
+            modoption.className = "modoption";
+            modoption.addEventListener("click", () => {
+                if (localStorage.getItem(mod.title) === 'true') {
+                    mod.active = false; 
+                    localStorage.setItem(mod.title, mod.active); 
+                    modoption.classList.remove("selected"); 
+                    modslauncher = modslauncher.filter(obj => obj !== mod.link); 
+                    localStorage.setItem("modslauncher", JSON.stringify(modslauncher.filter(obj => obj !== mod.link))); 
+                }
+                else {
+                    mod.active = true; 
+                    localStorage.setItem(mod.title, mod.active); 
+                    modoption.classList.add("selected"); 
+                    modslauncher.push(mod.link); 
+                    localStorage.setItem("modslauncher", JSON.stringify(modslauncher)); 
+				} 
+            });
+            if (localStorage.getItem(mod.title) === 'true') {
+                modoption.classList.add("selected");
+            }
+            const modoptionimg = document.createElement("img");
+            modoptionimg.src = mod.icon;
+
+            const moddetails = document.createElement("div");
+            moddetails.className = "moddetails";
+            const moddetailtitle = document.createElement("p");
+            moddetailtitle.className = "bolded modtitle";
+            moddetailtitle.innerHTML = mod.title;
+            const moddetailauthor = document.createElement("p");
+            moddetailauthor.className = "modauthor";
+            moddetailauthor.innerHTML = mod.author;
+            const moddetaildesc = document.createElement("p");
+            moddetaildesc.innerHTML = mod.description;
+
+            moddetails.appendChild(moddetailtitle);
+            moddetails.appendChild(moddetailauthor);
+            moddetails.appendChild(moddetaildesc);
+            modoption.appendChild(modoptionimg);
+            modoption.appendChild(moddetails);
+            mods.appendChild(modoption);
+        }
+        )
+    })
+};
+
 
 function newinstallation(data) {
     const installationscreenheader = document.createElement("div");
@@ -1155,7 +1213,6 @@ function webedition(){
     document.getElementById('game-bg').style.backgroundImage = 'url(./assets/images/web-edition.png)';
     document.getElementById('game-title').src = './assets/images/web-title.png';
     document.getElementById('gameedition').innerHTML = 'EAGLERCRAFT WEB EDITION';
-    document.getElementById('header2').style.display = 'none';
     document.getElementById('header7').style.display = 'none';
     document.getElementById('header8').style.display = 'none';
     document.getElementById('header9').style.display = 'none';
@@ -1294,7 +1351,11 @@ function playheader(){
 function modsheader(){
 	localStorage.setItem("header", "mods")
     resetHeaderSelected();
-    generatemods();
+    if (localStorage.getItem("startupprofile") === "1") {
+		generaterinth()
+	} else {
+    generatemods();	
+	}
     document.getElementById('mods').style.display = "flex";
     document.getElementById('header2').classList.add('selected');
 }

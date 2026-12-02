@@ -105,7 +105,7 @@
         <div id="gtabs6" class="sidebarOptions sidebarBottom" onclick="settingsmenu()">
             <img src="./assets/images/sidebar/m-settings.png"><div class="gTabsText"><p> Settings</p></div>
         </div>
-        <div class="launcherVersion"><p>v1.6.3</p></div>
+        <div class="launcherVersion"><p>v1.6.4</p></div>
     </div>
     <div class="mainPage">
         <div class="gameHeader">
@@ -309,6 +309,13 @@
                     <div class="settingcard compact" data-themename="hacked" onclick="settheme('hacked')"><span class="themedot" style="background: #0a3502;"></span><p class="bolded">Hacked</p></div>
                     <div class="settingcard compact" data-themename="nebula" onclick="settheme('nebula')"><span class="themedot" style="background: #220328;"></span><p class="bolded">Nebula</p></div>
                 </div>
+                <p class="bolded settingstitle">MOD IMPORT MODE</p>
+                <p class="settingsdesc">How a mod gets imported onto your device.</p>
+                <div class="settingcards" id="launchmodecards">
+                    <div class="settingcard" data-modmode="copy" onclick="setmodmode('copy')"><p class="bolded">Copy</p><p class="carddesc">Copies the mod code onto your clipboard</p></div>
+                    <div class="settingcard" data-modmode="download" onclick="setmodmode('download')"><p class="bolded">Download</p><p class="carddesc">Downloads the .lua file to your device</p></div>
+                    <div class="settingcard" data-modmode="popup" disabled><p class="bolded">Inject into zeus build</p><p class="carddesc">Coming soon!</p></div>
+                </div>
                 <p class="bolded settingstitle">LAUNCHER USERNAME</p>
                 <input id="usernameinput" type="text" autocomplete="off" placeholder="Username" onkeyup="usernamechange()">
                 <div class="clearstoragebutton" onclick="clearlocalstorage()">
@@ -326,8 +333,8 @@
                 </div>
                 <hr>
                 <p class="bolded settingstitle">UI</p>
-                <p class="settingsdetails">v1.6.3</p>
-                <p class="settingsdetails">November 28th, 2026</p>
+                <p class="settingsdetails">v1.6.4</p>
+                <p class="settingsdetails">December 1st, 2026</p>
                 <hr>
                 <p class="bolded settingstitle">LEGAL AND CREDITS</p>
                 <p class="settingsdetails">This website is not affiliated with Mojang.</p>

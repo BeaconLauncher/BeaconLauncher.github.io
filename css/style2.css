@@ -476,6 +476,7 @@ hr {
 }
 
 .modoption img {
+	padding: 2vw;
     background-color: var(--ui-main);
 }
 
@@ -488,6 +489,7 @@ hr {
     padding: 0.5vw;
     height: -webkit-fill-available;
     font-size: 1.1vw;
+    padding: 1vw;
 }
 
 .modtitle {

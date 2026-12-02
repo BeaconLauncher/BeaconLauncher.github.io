@@ -39,6 +39,19 @@ function dontForgetThePizza(alttext) {
     }, 3200);
 }
 
+function downloadLua(text, filename) {
+  const blob = new Blob([text], { type: "text/plain;charset=utf-8" });
+  const url = URL.createObjectURL(blob);
+  const link = document.createElement("a");
+
+  link.href = url;
+  link.download = filename.endsWith(".lua") ? filename : `${filename}.lua`;
+  link.click();
+
+  URL.revokeObjectURL(url);
+}
+
+
 dontForgetThePizza()
 
 function shuffle(array) {
@@ -255,11 +268,19 @@ function generatemods() {
             const modoption = document.createElement("div");
             modoption.className = "modoption";
             modoption.addEventListener("click", () => {
-				dontForgetThePizza("Copying mod code...")
-				fetch(`https://gdsexxjdgbkskwxvzcda.supabase.co/rest/v1/mods?select=import_code&id=eq.${mod.id}&status=eq.published&apikey=sb_publishable_cIDup8-hLt-7bSfhcttq3g_dHI_tdJQ`).then((response) => response.json()).then((data) => {
-					navigator.clipboard.writeText(data[0].import_code)
-					dontForgetThePizza("Mod code copied!")
-				})
+				if (localStorage.getItem("modmode") === "download") {
+					dontForgetThePizza("Downloading mod code...")
+					fetch(`https://gdsexxjdgbkskwxvzcda.supabase.co/rest/v1/mods?select=import_code&id=eq.${mod.id}&status=eq.published&apikey=sb_publishable_cIDup8-hLt-7bSfhcttq3g_dHI_tdJQ`).then((response) => response.json()).then((data) => {
+						downloadLua(data[0].import_code, mod.title)
+						dontForgetThePizza("Download started!")
+					})
+				} else {
+					dontForgetThePizza("Copying mod code...")
+					fetch(`https://gdsexxjdgbkskwxvzcda.supabase.co/rest/v1/mods?select=import_code&id=eq.${mod.id}&status=eq.published&apikey=sb_publishable_cIDup8-hLt-7bSfhcttq3g_dHI_tdJQ`).then((response) => response.json()).then((data) => {
+						navigator.clipboard.writeText(data[0].import_code)
+						dontForgetThePizza("Mod code copied!")
+					})
+				}
             });
             if (localStorage.getItem(mod.title) === 'true') {
                 modoption.classList.add("selected");
@@ -1436,9 +1457,14 @@ else if (localStorage.getItem("launcherpresets") == 'false') {
     presetscheckbox.checked = false;
 }
 
-// Launch Mode, Theme
+// Launch/Mod Mode, Theme
 function setlaunchmode(mode) {
     localStorage.setItem("launchmode", mode);
+    syncsettings();
+};
+
+function setmodmode(mode) {
+    localStorage.setItem("modmode", mode);
     syncsettings();
 };
 
@@ -1451,9 +1477,11 @@ function settheme(name) {
 function syncsettings() {
     const root = document.documentElement;
     const mode = localStorage.getItem("launchmode") || "same";
+    const mod = localStorage.getItem("modmode") || "copy";
     const theme = localStorage.getItem("theme") || "default";
     if (theme === "default") {delete root.dataset.theme} else {root.dataset.theme = theme};
     document.querySelectorAll("[data-launchmode]").forEach((card) => card.classList.toggle("selected", card.dataset.launchmode === mode));
+    document.querySelectorAll("[data-modmode]").forEach((card) => card.classList.toggle("selected", card.dataset.modmode === mod));
     document.querySelectorAll("[data-themename]").forEach((card) => card.classList.toggle("selected", card.dataset.themename === theme));
 };
 syncsettings();

@@ -66,7 +66,7 @@
   "title": "Eaglercraft 1.15.2 WASM",
   "version": "1.15.2-wasm",
   "type": "wasm",
-  "icon": "./assets/images/wiki-icons/bee-wasm.gif",
+  "icon": "./assets/images/wiki-icons/bee-wasm.png",
   "link": "./mc/1.15.2-wasm/"
  },
  {

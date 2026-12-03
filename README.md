@@ -11,6 +11,7 @@
 > I used generative AI to assist with:
 > - the server list
 > - backend servers/workers
+> - porting Eaglercraft versions from gx launcher
 > - porting features from StarlightGG
 
 <hr>

@@ -33,7 +33,7 @@
   <div id="warn"></div>
 </div>
 <script>
-const PAK_URL = "https://YOUR-R2-DOMAIN/cronus/cronus.pak";
+const PAK_URL = "https://github.com/BeaconLauncher/BeaconLauncher.github.io/releases/download/cronus-v1/cronus.pak";
 const APP_URL = "./index.html";
 const SW_URL = "./sw.js";
 const RELOAD_KEY = "cronus-coi-reload";
@@ -138,7 +138,7 @@ async function downloadPakOnce() {
     location.href = APP_URL;
   } catch (err) {
     setStatus("Error");
-    warn(String(err) + "<br>Check that the R2 bucket sends CORS headers for this origin, then retry.");
+    warn(String(err) + "<br>Check that the release asset exists and is public, then retry.");
     doneEl.style.display = "block";
   }
 })();

@@ -1,4 +1,17 @@
-[  	 	
+[  	 
+	{
+        "title": "Site update: Add 57 new versions",
+        "version": "v1.6.5",
+        "description": "Added 57 new Eaglercraft version and 53 new offline downloads",
+        "date": "December 3st, 2026",
+        "icon": "/sidebar/i-web.png",
+        "type": "site",
+        "notes": [
+            "Added 57 new versions (ai-assisted)",
+            "Added 53 new offline downloads (ai-assisted)",
+            "Removed herobrine"
+        ]
+    },	
 	{
         "title": "Site update: Updated mod menu",
         "version": "v1.6.4",

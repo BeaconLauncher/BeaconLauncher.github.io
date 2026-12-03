@@ -73,7 +73,7 @@
   "title": "Eaglercraft 1.15.2 WASM",
   "version": "1.15.2-wasm",
   "type": "wasm",
-  "icon": "https://minecraft.wiki/images/Bee_Spawn_Egg_JE2_BE1.png",
+  "icon": "https://minecraft.wiki/images/Bee_JE1.gif",
   "link": "./mc/1.15.2-wasm/"
  },
  {
@@ -94,14 +94,14 @@
   "title": "Eaglercraft 1.13.2",
   "version": "1.13.2",
   "type": "js",
-  "icon": "https://minecraft.wiki/images/Heart_of_the_Sea_JE1_BE2.png",
+  "icon": "https://minecraft.wiki/images/Conduit_JE1_BE1.png",
   "link": "./mc/1.13.2/"
  },
  {
   "title": "Eaglercraft 1.13.2 WASM",
   "version": "1.13.2-wasm",
   "type": "wasm",
-  "icon": "https://minecraft.wiki/images/Heart_of_the_Sea_JE1_BE2.png",
+  "icon": "https://minecraft.wiki/images/Conduit_JE1_BE1.png",
   "link": "./mc/1.13.2-wasm/"
  },
  {
@@ -165,7 +165,7 @@
   "title": "Eaglercraft 1.5.2 WASM",
   "version": "1.5.2-wasm",
   "type": "wasm",
-  "icon": "https://minecraft.wiki/images/Hopper_(item)_JE3_BE2.png",
+  "icon": "https://minecraft.wiki/images/Hopper_%28N%29_JE8.png",
   "link": "./mc/1.5.2-wasm/"
  },
  {
@@ -186,7 +186,7 @@
   "title": "Eaglercraft 1.3.2 WASM",
   "version": "1.3.2-wasm",
   "type": "wasm",
-  "icon": "https://minecraft.wiki/images/Emerald_JE3_BE3.png",
+  "icon": "https://minecraft.wiki/images/Block_of_Emerald_JE1_BE1.png",
   "link": "./mc/1.3.2-wasm/"
  },
  {
@@ -222,7 +222,7 @@
   "title": "Eaglercraft 1.1",
   "version": "1.1",
   "type": "js",
-  "icon": "https://minecraft.wiki/images/Pig_Spawn_Egg_JE2_BE1.png",
+  "icon": "https://minecraft.wiki/images/Temperate_Pig_JE3.png",
   "link": "./mc/1.1/"
  },
  {
@@ -245,14 +245,14 @@
   "title": "Eaglercraft Beta 1.9 Pre-Release 5",
   "version": "b1.9-pre5",
   "type": "js",
-  "icon": "https://minecraft.wiki/images/Blaze_Rod_JE1_BE1.png",
+  "icon": "https://minecraft.wiki/images/Mycelium_JE1_BE1.png",
   "link": "./mc/b1.9/"
  },
  {
   "title": "Eaglercraft Beta 1.9 Pre-Release 5 WASM",
   "version": "b1.9-pre5-wasm",
   "type": "wasm",
-  "icon": "https://minecraft.wiki/images/Blaze_Rod_JE1_BE1.png",
+  "icon": "https://minecraft.wiki/images/Mycelium_JE1_BE1.png",
   "link": "./mc/b1.9-wasm/"
  },
  {
@@ -266,7 +266,7 @@
   "title": "Eaglercraft Beta 1.8.1 WASM",
   "version": "b1.8.1-wasm",
   "type": "wasm",
-  "icon": "https://minecraft.wiki/images/Melon_Slice_JE2_BE2.png",
+  "icon": "https://minecraft.wiki/images/Melon_JE1_BE1.png",
   "link": "./mc/b1.8.1-wasm/"
  },
  {
@@ -281,14 +281,14 @@
   "title": "Eaglercraft Beta 1.6.4",
   "version": "b1.6.4",
   "type": "js",
-  "icon": "https://minecraft.wiki/images/Map_(item)_JE4_BE3.png",
+  "icon": "https://minecraft.wiki/images/Dead_Bush_JE2_BE2.png",
   "link": "./mc/b1.6.4/"
  },
  {
   "title": "Eaglercraft Beta 1.5",
   "version": "b1.5",
   "type": "js",
-  "icon": "https://minecraft.wiki/images/Powered_Rail_(EW)_JE1_BE1.png",
+  "icon": "https://minecraft.wiki/images/Dropper_%28S%29_JE3.png",
   "link": "./mc/b1.5/"
  },
  {
@@ -311,7 +311,7 @@
   "title": "Eaglercraft Beta 1.3 WASM",
   "version": "b1.3-wasm",
   "type": "wasm",
-  "icon": "https://minecraft.wiki/images/Red_Bed_(item)_JE1_BE1.png",
+  "icon": "https://minecraft.wiki/images/Red_Bed_%28N%29_JE1.png",
   "link": "./mc/b1.3-wasm/"
  },
  {
@@ -340,21 +340,21 @@
   "title": "Eaglercraft Alpha 1.0.6_03",
   "version": "a1.0.6_03",
   "type": "js",
-  "icon": "https://minecraft.wiki/images/Diamond_JE3_BE3.png",
+  "icon": "https://minecraft.wiki/images/Diamond_Ore_JE4_BE4.png",
   "link": "./mc/a1.0.6_03/"
  },
  {
   "title": "Eaglercraft Alpha 1.0.4",
   "version": "a1.0.4",
   "type": "js",
-  "icon": "https://minecraft.wiki/images/Iron_Ingot_JE3_BE2.png",
+  "icon": "https://minecraft.wiki/images/Block_of_Iron_JE2_BE1.png",
   "link": "./mc/a1.0.4/"
  },
  {
   "title": "Eaglercraft Alpha 1.0.1_01",
   "version": "a1.0.1_01",
   "type": "js",
-  "icon": "https://minecraft.wiki/images/Redstone_Dust_JE2_BE2.png",
+  "icon": "https://minecraft.wiki/images/Redstone_Ore_JE1_BE1.png",
   "link": "./mc/a1.0.1_01/"
  },
  {
@@ -389,7 +389,7 @@
   "title": "Eaglercraft Indev 20100223 WASM",
   "version": "indev-20100223-wasm",
   "type": "wasm",
-  "icon": "https://minecraft.wiki/images/Diamond_JE3_BE3.png",
+  "icon": "https://minecraft.wiki/images/Diamond_Ore_JE4_BE4.png",
   "link": "./mc/indev-20100223-wasm/"
  },
  {

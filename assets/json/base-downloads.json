@@ -52,7 +52,7 @@
   "title": "Eaglercraft 1.16.5",
   "version": "1.16.5",
   "type": "js",
-  "icon": "https://minecraft.wiki/images/Ancient_Debris_JE1_BE1.png",
+  "icon": "./assets/images/wiki-icons/ancient-debris.png",
   "link": "./mc/1.16.5/"
  },
  {
@@ -66,21 +66,21 @@
   "title": "Eaglercraft 1.15.2",
   "version": "1.15.2",
   "type": "js",
-  "icon": "https://minecraft.wiki/images/Honey_Block_JE1_BE2.png",
+  "icon": "./assets/images/wiki-icons/honey-block.png",
   "link": "./mc/1.15.2/"
  },
  {
   "title": "Eaglercraft 1.15.2 WASM",
   "version": "1.15.2-wasm",
   "type": "wasm",
-  "icon": "https://minecraft.wiki/images/Bee_JE1.gif",
+  "icon": "./assets/images/wiki-icons/bee-wasm.gif",
   "link": "./mc/1.15.2-wasm/"
  },
  {
   "title": "Eaglercraft 1.14.4",
   "version": "1.14.4",
   "type": "js",
-  "icon": "https://minecraft.wiki/images/Campfire_(S)_JE2_BE2.png",
+  "icon": "./assets/images/wiki-icons/campfire.png",
   "link": "./mc/1.14.4/"
  },
  {
@@ -94,14 +94,14 @@
   "title": "Eaglercraft 1.13.2",
   "version": "1.13.2",
   "type": "js",
-  "icon": "https://minecraft.wiki/images/Conduit_JE1_BE1.png",
+  "icon": "./assets/images/wiki-icons/conduit.png",
   "link": "./mc/1.13.2/"
  },
  {
   "title": "Eaglercraft 1.13.2 WASM",
   "version": "1.13.2-wasm",
   "type": "wasm",
-  "icon": "https://minecraft.wiki/images/Conduit_JE1_BE1.png",
+  "icon": "./assets/images/wiki-icons/conduit-wasm.png",
   "link": "./mc/1.13.2-wasm/"
  },
  {
@@ -122,21 +122,21 @@
   "title": "Eaglercraft 1.9.4 WASM",
   "version": "1.9.4-wasm",
   "type": "wasm",
-  "icon": "https://minecraft.wiki/images/Chorus_Flower_JE2_BE2.png",
+  "icon": "./assets/images/wiki-icons/chorus-flower-wasm.png",
   "link": "./mc/1.9.4-wasm/"
  },
  {
   "title": "Eaglercraft 1.7.10",
   "version": "1.7.10",
   "type": "js",
-  "icon": "https://minecraft.wiki/images/Acacia_Log_(UD)_JE8_BE3.png",
+  "icon": "./assets/images/wiki-icons/acacia-log.png",
   "link": "./mc/1.7.10/"
  },
  {
   "title": "Eaglercraft 1.7.10 WASM",
   "version": "1.7.10-wasm",
   "type": "wasm",
-  "icon": "https://minecraft.wiki/images/Acacia_Log_(UD)_JE8_BE3.png",
+  "icon": "./assets/images/wiki-icons/acacia-log-wasm.png",
   "link": "./mc/1.7.10-wasm/"
  },
  {
@@ -165,28 +165,28 @@
   "title": "Eaglercraft 1.5.2 WASM",
   "version": "1.5.2-wasm",
   "type": "wasm",
-  "icon": "https://minecraft.wiki/images/Hopper_%28N%29_JE8.png",
+  "icon": "./assets/images/wiki-icons/hopper-wasm.png",
   "link": "./mc/1.5.2-wasm/"
  },
  {
   "title": "Eaglercraft 1.4.7",
   "version": "1.4.7",
   "type": "js",
-  "icon": "https://minecraft.wiki/images/Beacon_JE6_BE2.png",
+  "icon": "./assets/images/wiki-icons/beacon.png",
   "link": "./mc/1.4.7/"
  },
  {
   "title": "Eaglercraft 1.4.7 WASM",
   "version": "1.4.7-wasm",
   "type": "wasm",
-  "icon": "https://minecraft.wiki/images/Beacon_JE6_BE2.png",
+  "icon": "./assets/images/wiki-icons/beacon-wasm.png",
   "link": "./mc/1.4.7-wasm/"
  },
  {
   "title": "Eaglercraft 1.3.2 WASM",
   "version": "1.3.2-wasm",
   "type": "wasm",
-  "icon": "https://minecraft.wiki/images/Block_of_Emerald_JE1_BE1.png",
+  "icon": "./assets/images/wiki-icons/block-of-emerald-wasm.png",
   "link": "./mc/1.3.2-wasm/"
  },
  {
@@ -201,28 +201,28 @@
   "title": "Eaglercraft 1.2.5 WASM",
   "version": "1.2.5-wasm",
   "type": "wasm",
-  "icon": "https://minecraft.wiki/images/Jungle_Log_(UD)_JE9_BE4.png",
+  "icon": "./assets/images/wiki-icons/jungle-log-wasm.png",
   "link": "./mc/1.2.5-wasm/"
  },
  {
   "title": "Eaglercraft 1.2.3",
   "version": "1.2.3",
   "type": "js",
-  "icon": "https://minecraft.wiki/images/Redstone_Lamp_JE3_BE2.png",
+  "icon": "./assets/images/wiki-icons/redstone-lamp.png",
   "link": "./mc/1.2.3/"
  },
  {
   "title": "Eaglercraft 1.2.3 WASM",
   "version": "1.2.3-wasm",
   "type": "wasm",
-  "icon": "https://minecraft.wiki/images/Redstone_Lamp_JE3_BE2.png",
+  "icon": "./assets/images/wiki-icons/redstone-lamp-wasm.png",
   "link": "./mc/1.2.3-wasm/"
  },
  {
   "title": "Eaglercraft 1.1",
   "version": "1.1",
   "type": "js",
-  "icon": "https://minecraft.wiki/images/Temperate_Pig_JE3.png",
+  "icon": "./assets/images/wiki-icons/pig.png",
   "link": "./mc/1.1/"
  },
  {
@@ -245,28 +245,28 @@
   "title": "Eaglercraft Beta 1.9 Pre-Release 5",
   "version": "b1.9-pre5",
   "type": "js",
-  "icon": "https://minecraft.wiki/images/Mycelium_JE1_BE1.png",
+  "icon": "./assets/images/wiki-icons/mycelium.png",
   "link": "./mc/b1.9/"
  },
  {
   "title": "Eaglercraft Beta 1.9 Pre-Release 5 WASM",
   "version": "b1.9-pre5-wasm",
   "type": "wasm",
-  "icon": "https://minecraft.wiki/images/Mycelium_JE1_BE1.png",
+  "icon": "./assets/images/wiki-icons/mycelium-wasm.png",
   "link": "./mc/b1.9-wasm/"
  },
  {
   "title": "Eaglercraft Beta 1.8.1",
   "version": "b1.8.1",
   "type": "js",
-  "icon": "https://minecraft.wiki/images/Iron_Bars_(NESW)_JE6.png",
+  "icon": "./assets/images/wiki-icons/iron-bars.png",
   "link": "./mc/b1.8.1/"
  },
  {
   "title": "Eaglercraft Beta 1.8.1 WASM",
   "version": "b1.8.1-wasm",
   "type": "wasm",
-  "icon": "https://minecraft.wiki/images/Melon_JE1_BE1.png",
+  "icon": "./assets/images/wiki-icons/melon-wasm.png",
   "link": "./mc/b1.8.1-wasm/"
  },
  {
@@ -281,14 +281,14 @@
   "title": "Eaglercraft Beta 1.6.4",
   "version": "b1.6.4",
   "type": "js",
-  "icon": "https://minecraft.wiki/images/Dead_Bush_JE2_BE2.png",
+  "icon": "./assets/images/wiki-icons/dead-bush.png",
   "link": "./mc/b1.6.4/"
  },
  {
   "title": "Eaglercraft Beta 1.5",
   "version": "b1.5",
   "type": "js",
-  "icon": "https://minecraft.wiki/images/Dropper_%28S%29_JE3.png",
+  "icon": "./assets/images/wiki-icons/dropper.png",
   "link": "./mc/b1.5/"
  },
  {
@@ -311,14 +311,14 @@
   "title": "Eaglercraft Beta 1.3 WASM",
   "version": "b1.3-wasm",
   "type": "wasm",
-  "icon": "https://minecraft.wiki/images/Red_Bed_%28N%29_JE1.png",
+  "icon": "./assets/images/wiki-icons/red-bed-wasm.png",
   "link": "./mc/b1.3-wasm/"
  },
  {
   "title": "Eaglercraft Beta 1.0.2 WASM",
   "version": "b1.0.2",
   "type": "wasm",
-  "icon": "https://minecraft.wiki/images/Note_Block_JE2_BE2.png",
+  "icon": "./assets/images/wiki-icons/note-block.png",
   "link": "./mc/b1.0.2/"
  },
  {
@@ -333,28 +333,28 @@
   "title": "Eaglercraft Alpha 1.0.16_02 WASM",
   "version": "a1.0.16_02-wasm",
   "type": "wasm",
-  "icon": "https://minecraft.wiki/images/Oak_Fence_JE4_BE2.png",
+  "icon": "./assets/images/wiki-icons/oak-fence-wasm.png",
   "link": "./mc/a1.0.16_02-wasm/"
  },
  {
   "title": "Eaglercraft Alpha 1.0.6_03",
   "version": "a1.0.6_03",
   "type": "js",
-  "icon": "https://minecraft.wiki/images/Diamond_Ore_JE4_BE4.png",
+  "icon": "./assets/images/wiki-icons/diamond-ore.png",
   "link": "./mc/a1.0.6_03/"
  },
  {
   "title": "Eaglercraft Alpha 1.0.4",
   "version": "a1.0.4",
   "type": "js",
-  "icon": "https://minecraft.wiki/images/Block_of_Iron_JE2_BE1.png",
+  "icon": "./assets/images/wiki-icons/block-of-iron.png",
   "link": "./mc/a1.0.4/"
  },
  {
   "title": "Eaglercraft Alpha 1.0.1_01",
   "version": "a1.0.1_01",
   "type": "js",
-  "icon": "https://minecraft.wiki/images/Redstone_Ore_JE1_BE1.png",
+  "icon": "./assets/images/wiki-icons/redstone-ore.png",
   "link": "./mc/a1.0.1_01/"
  },
  {
@@ -368,140 +368,140 @@
   "title": "Eaglercraft Indev 20100214",
   "version": "indev-20100214",
   "type": "js",
-  "icon": "https://minecraft.wiki/images/Crafting_Table_JE4_BE3.png",
+  "icon": "./assets/images/wiki-icons/crafting-table.png",
   "link": "./mc/indev-20100214/"
  },
  {
   "title": "Eaglercraft Indev 20100214 WASM",
   "version": "indev-20100214-wasm",
   "type": "wasm",
-  "icon": "https://minecraft.wiki/images/Crafting_Table_JE4_BE3.png",
+  "icon": "./assets/images/wiki-icons/crafting-table-wasm.png",
   "link": "./mc/indev-20100214-wasm/"
  },
  {
   "title": "Eaglercraft Indev 20100219 WASM",
   "version": "indev-20100219-wasm",
   "type": "wasm",
-  "icon": "https://minecraft.wiki/images/Diamond_Ore_JE4_BE4.png",
+  "icon": "./assets/images/wiki-icons/diamond-ore-wasm.png",
   "link": "./mc/indev-20100219-wasm/"
  },
  {
   "title": "Eaglercraft Indev 20100223 WASM",
   "version": "indev-20100223-wasm",
   "type": "wasm",
-  "icon": "https://minecraft.wiki/images/Diamond_Ore_JE4_BE4.png",
+  "icon": "./assets/images/wiki-icons/diamond-ore-wasm.png",
   "link": "./mc/indev-20100223-wasm/"
  },
  {
   "title": "Eaglercraft 4K",
   "version": "4k",
   "type": "js",
-  "icon": "https://minecraft.wiki/images/Block_of_Gold_JE6_BE3.png",
+  "icon": "./assets/images/wiki-icons/block-of-gold.png",
   "link": "./mc/4k/"
  },
  {
   "title": "Eaglercraft Classic 0.0.25a_05 WASM",
   "version": "c0.0.25a_05-wasm",
   "type": "wasm",
-  "icon": "https://minecraft.wiki/images/Mossy_Cobblestone_JE2_BE1.png",
+  "icon": "./assets/images/wiki-icons/mossy-cobblestone-wasm.png",
   "link": "./mc/c0.0.25a_05-wasm/"
  },
  {
   "title": "Eaglercraft Classic 0.0.24a_03 WASM",
   "version": "c0.0.24a_03-wasm",
   "type": "wasm",
-  "icon": "https://minecraft.wiki/images/Bedrock_JE2_BE2.png",
+  "icon": "./assets/images/wiki-icons/bedrock-wasm.png",
   "link": "./mc/c0.0.24a_03-wasm/"
  },
  {
   "title": "Eaglercraft Classic 0.0.23a_01 WASM",
   "version": "c0.0.23a_01-wasm",
   "type": "wasm",
-  "icon": "https://minecraft.wiki/images/Gold_Ore_JE6.png",
+  "icon": "./assets/images/wiki-icons/gold-ore-wasm.png",
   "link": "./mc/c0.0.23a_01-wasm/"
  },
  {
   "title": "Eaglercraft Classic 0.0.22a_05 WASM",
   "version": "c0.0.22a_05-wasm",
   "type": "wasm",
-  "icon": "https://minecraft.wiki/images/Red_Mushroom_JE1.png",
+  "icon": "./assets/images/wiki-icons/red-mushroom-wasm.png",
   "link": "./mc/c0.0.22a_05-wasm/"
  },
  {
   "title": "Eaglercraft Classic 0.0.21a WASM",
   "version": "c0.0.21a-wasm",
   "type": "wasm",
-  "icon": "https://minecraft.wiki/images/Glass_JE4.png",
+  "icon": "./assets/images/wiki-icons/glass-wasm.png",
   "link": "./mc/c0.0.21a-wasm/"
  },
  {
   "title": "Eaglercraft Classic 0.0.20a_02 WASM",
   "version": "c0.0.20a_02-wasm",
   "type": "wasm",
-  "icon": "https://minecraft.wiki/images/Dandelion_JE2.png",
+  "icon": "./assets/images/wiki-icons/dandelion-wasm.png",
   "link": "./mc/c0.0.20a_02-wasm/"
  },
  {
   "title": "Eaglercraft Classic 0.0.19a_06 WASM",
   "version": "c0.0.19a_06-wasm",
   "type": "wasm",
-  "icon": "https://minecraft.wiki/images/Sponge_JE2_BE2.png",
+  "icon": "./assets/images/wiki-icons/sponge-wasm.png",
   "link": "./mc/c0.0.19a_06-wasm/"
  },
  {
   "title": "Eaglercraft Classic 0.0.18a_02 WASM",
   "version": "c0.0.18a_02-wasm",
   "type": "wasm",
-  "icon": "https://minecraft.wiki/images/Oak_Sapling_JE1.png",
+  "icon": "./assets/images/wiki-icons/oak-sapling-wasm.png",
   "link": "./mc/c0.0.18a_02-wasm/"
  },
  {
   "title": "Eaglercraft Classic 0.0.17a WASM",
   "version": "c0.0.17a-wasm",
   "type": "wasm",
-  "icon": "https://minecraft.wiki/images/Coal_Ore_JE5_BE4.png",
+  "icon": "./assets/images/wiki-icons/coal-ore-wasm.png",
   "link": "./mc/c0.0.17a-wasm/"
  },
  {
   "title": "Eaglercraft Classic 0.0.16a_02 WASM",
   "version": "c0.0.16a_02-wasm",
   "type": "wasm",
-  "icon": "https://minecraft.wiki/images/Iron_Ore_JE6_BE4.png",
+  "icon": "./assets/images/wiki-icons/iron-ore-wasm.png",
   "link": "./mc/c0.0.16a_02-wasm/"
  },
  {
   "title": "Eaglercraft Classic 0.0.15a WASM",
   "version": "c0.0.15a-wasm",
   "type": "wasm",
-  "icon": "https://minecraft.wiki/images/Gravel_JE4_BE3.png",
+  "icon": "./assets/images/wiki-icons/gravel-wasm.png",
   "link": "./mc/c0.0.15a-wasm/"
  },
  {
   "title": "Eaglercraft Classic 0.0.14a_08 WASM",
   "version": "c0.0.14a_08-wasm",
   "type": "wasm",
-  "icon": "https://minecraft.wiki/images/Sand_JE5_BE3.png",
+  "icon": "./assets/images/wiki-icons/sand-wasm.png",
   "link": "./mc/c0.0.14a_08-wasm/"
  },
  {
   "title": "Eaglercraft Classic 0.0.13a_03 WASM",
   "version": "c0.0.13a_03-wasm",
   "type": "wasm",
-  "icon": "https://minecraft.wiki/images/Oak_Planks_JE6.png",
+  "icon": "./assets/images/wiki-icons/oak-planks-wasm.png",
   "link": "./mc/c0.0.13a_03-wasm/"
  },
  {
   "title": "Eaglercraft Classic 0.0.12a_03 WASM",
   "version": "c0.0.12a_03-wasm",
   "type": "wasm",
-  "icon": "https://minecraft.wiki/images/Cobblestone_JE3_BE2.png",
+  "icon": "./assets/images/wiki-icons/cobblestone-wasm.png",
   "link": "./mc/c0.0.12a_03-wasm/"
  },
  {
   "title": "Eaglercraft Classic 0.0.11a WASM",
   "version": "c0.0.11a-wasm",
   "type": "wasm",
-  "icon": "https://minecraft.wiki/images/Stone_JE5_BE3.png",
+  "icon": "./assets/images/wiki-icons/stone-wasm.png",
   "link": "./mc/c0.0.11a-wasm/"
  },
  {
@@ -540,28 +540,28 @@
   "title": "Eaglercraft Alpha 1.2.6 WASM",
   "version": "a1.2.6-wasm",
   "type": "wasm",
-  "icon": "https://minecraft.wiki/images/Jack_o%27Lantern_(S)_JE3.png",
+  "icon": "./assets/images/wiki-icons/jack-olantern-wasm.png",
   "link": "./mc/a1.2.6-wasm/"
  },
  {
   "title": "Eaglercraft rd-161348 WASM",
   "version": "rd-161348-wasm",
   "type": "wasm",
-  "icon": "https://minecraft.wiki/images/Oak_Log_(UD)_JE8_BE3.png",
+  "icon": "./assets/images/wiki-icons/oak-log-wasm.png",
   "link": "./mc/rd-161348-wasm/"
  },
  {
   "title": "Eaglercraft rd-160052 WASM",
   "version": "rd-160052-wasm",
   "type": "wasm",
-  "icon": "https://minecraft.wiki/images/Dirt_JE2_BE2.png",
+  "icon": "./assets/images/wiki-icons/dirt-wasm.png",
   "link": "./mc/rd-160052-wasm/"
  },
  {
   "title": "Eaglercraft rd-131655 WASM",
   "version": "rd-131655-wasm",
   "type": "wasm",
-  "icon": "https://minecraft.wiki/images/Grass_Block_JE7_BE6.png",
+  "icon": "./assets/images/wiki-icons/grass-block-wasm.png",
   "link": "./mc/rd-131655-wasm/"
  }
 ]

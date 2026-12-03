@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Cronus — Eaglercraft Bedrock</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  :root { color-scheme: dark; }
+  body {
+    margin: 0; min-height: 100vh; display: flex; align-items: center; justify-content: center;
+    background: #1d1d21; color: #eee; font-family: monospace; font-size: 16px;
+  }
+  .box { width: min(560px, 90vw); text-align: center; }
+  h1 { font-size: 22px; margin: 0 0 6px; }
+  #status { color: #aaa; margin: 10px 0 18px; min-height: 20px; }
+  #bar { width: 100%; height: 22px; background: #000; border: 2px solid #555; box-sizing: border-box; }
+  #fill { width: 0%; height: 100%; background: #3aa33a; transition: width .15s linear; }
+  #done { display: none; margin-top: 18px; }
+  a.button, button {
+    display: inline-block; padding: 10px 22px; background: #3aa33a; color: #fff; text-decoration: none;
+    border: 2px solid #2a7d2a; font-family: monospace; font-size: 16px; cursor: pointer;
+  }
+  #warn { display: none; margin-top: 18px; padding: 10px; border: 2px solid #b36a00; background: #2a2000; color: #ffd28a; font-size: 14px; }
+  a { color: #7ec8ff; }
+</style>
+</head>
+<body>
+<div class="box">
+  <h1>Cronus — Eaglercraft Bedrock</h1>
+  <div id="status">Starting…</div>
+  <div id="bar"><div id="fill"></div></div>
+  <div id="done"><a class="button" id="playlink" href="./game/index.html">Play Cronus</a></div>
+  <div id="warn"></div>
+</div>
+<script>
+const PAK_URL = "https://github.com/BeaconLauncher/BeaconLauncher.github.io/releases/download/cronus-v1/cronus.pak";
+const APP_URL = "./game/index.html";
+const SW_URL = "./sw.js";
+const RELOAD_KEY = "cronus-coi-reload";
+const CACHE_NAME = "cronus-v1";
+
+const statusEl = document.getElementById("status");
+const fillEl = document.getElementById("fill");
+const doneEl = document.getElementById("done");
+const warnEl = document.getElementById("warn");
+
+function setStatus(text) { statusEl.textContent = text; }
+function setProgress(fraction) {
+  fillEl.style.width = Math.min(100, fraction * 100).toFixed(1) + "%";
+}
+function warn(html) { warnEl.innerHTML = html; warnEl.style.display = "block"; }
+
+async function isolate() {
+  if (crossOriginIsolated) { sessionStorage.removeItem(RELOAD_KEY); return true; }
+  if (!("serviceWorker" in navigator)) {
+    warn("This browser cannot become cross-origin isolated, which Cronus requires. Try Chrome or Firefox.");
+    return false;
+  }
+  await navigator.serviceWorker.register(SW_URL, { scope: "/" });
+  if (!sessionStorage.getItem(RELOAD_KEY)) {
+    sessionStorage.setItem(RELOAD_KEY, "1");
+    location.reload();
+    return false;
+  }
+  await navigator.serviceWorker.ready;
+  if (!crossOriginIsolated) {
+    warn("The page is not cross-origin isolated. The <code>_headers</code> file must be deployed " +
+         "alongside this page (Cloudflare Pages applies it automatically). Check the deployment, or " +
+         "inspect the response headers for <code>Cross-Origin-Opener-Policy</code>.");
+    return false;
+  }
+  return true;
+}
+
+async function cachedPak() {
+  const cache = await caches.open(CACHE_NAME);
+  return (await cache.match(PAK_URL)) || null;
+}
+
+async function downloadPak() {
+  setStatus("Downloading world data…");
+  const response = await fetch(PAK_URL, { mode: "cors" });
+  if (!response.ok) throw new Error("Pak download failed: HTTP " + response.status);
+  const total = Number(response.headers.get("Content-Length")) || 0;
+  if (!response.body) {
+    const blob = await response.blob();
+    setProgress(1);
+    return blob;
+  }
+  const reader = response.body.getReader();
+  const chunks = [];
+  let received = 0;
+  for (;;) {
+    const { done, value } = await reader.read();
+    if (done) break;
+    chunks.push(value);
+    received += value.length;
+    setProgress(total ? received / total : 0.5);
+    setStatus("Downloading world data… " + (received / 1048576).toFixed(1) + " MB" + (total ? " / " + (total / 1048576).toFixed(1) + " MB" : ""));
+  }
+  setProgress(1);
+  return new Blob(chunks, { type: response.headers.get("Content-Type") || "application/octet-stream" });
+}
+
+(async () => {
+  try {
+    setStatus("Preparing…");
+    if (!(await isolate())) return;
+    if (!(await navigator.serviceWorker.getRegistration())) {
+      await navigator.serviceWorker.register(SW_URL, { scope: "/" });
+      await navigator.serviceWorker.ready;
+    }
+    if (await cachedPak()) {
+      setProgress(1);
+      setStatus("World data already downloaded.");
+    } else {
+      const blob = await downloadPak();
+      setStatus("Saving…");
+      const cache = await caches.open(CACHE_NAME);
+      await cache.put(PAK_URL, new Response(blob, {
+        headers: {
+          "Content-Type": "application/octet-stream",
+          "Content-Length": String(blob.size)
+        }
+      }));
+    }
+    setStatus("Launching Cronus…");
+    location.href = APP_URL;
+  } catch (err) {
+    setStatus("Error");
+    warn(String(err) + "<br>Check that the release asset exists and is public, then retry.");
+    doneEl.style.display = "block";
+  }
+})();
+</script>
+</body>
+</html>

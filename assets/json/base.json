@@ -588,6 +588,20 @@
   "active": false
  },
  {
+  "title": "Eaglercraft rd-161348 WASM",
+  "version": "rd-161348-wasm",
+  "icon": "./assets/images/wiki-icons/oak-log-wasm.png",
+  "link": "./mc/rd-161348-wasm/",
+  "active": false
+ },
+ {
+  "title": "Eaglercraft rd-160052 WASM",
+  "version": "rd-160052-wasm",
+  "icon": "./assets/images/wiki-icons/dirt-wasm.png",
+  "link": "./mc/rd-160052-wasm/",
+  "active": false
+ },
+ {
   "title": "Eaglercraft rd-132328",
   "version": "rd-132328",
   "icon": "./assets/images/mc-icons/player-head.png",
@@ -613,20 +627,6 @@
   "version": "rd-132211-wasm",
   "icon": "./assets/images/mc-icons/grass-old-wasm.png",
   "link": "./mc/rd-132211-wasm/",
-  "active": false
- },
- {
-  "title": "Eaglercraft rd-161348 WASM",
-  "version": "rd-161348-wasm",
-  "icon": "./assets/images/wiki-icons/oak-log-wasm.png",
-  "link": "./mc/rd-161348-wasm/",
-  "active": false
- },
- {
-  "title": "Eaglercraft rd-160052 WASM",
-  "version": "rd-160052-wasm",
-  "icon": "./assets/images/wiki-icons/dirt-wasm.png",
-  "link": "./mc/rd-160052-wasm/",
   "active": false
  },
  {

@@ -42,13 +42,6 @@
   "link": "./mc/1.20.6-wasm/"
  },
  {
-  "title": "Eaglercraft 1.16.5 WASM",
-  "version": "1.16.5-u3-wasm",
-  "type": "wasm",
-  "icon": "./assets/images/mc-icons/crimson-nylium-wasm.png",
-  "link": "./mc/1.16.5-wasm/"
- },
- {
   "title": "Eaglercraft 1.16.5",
   "version": "1.16.5",
   "type": "js",
@@ -56,11 +49,11 @@
   "link": "./mc/1.16.5/"
  },
  {
-  "title": "Eaglercraft 1.14.4 WASM",
-  "version": "1.14.4-u1-wasm",
+  "title": "Eaglercraft 1.16.5 WASM",
+  "version": "1.16.5-u3-wasm",
   "type": "wasm",
-  "icon": "./assets/images/mc-icons/pillager-head-wasm.png",
-  "link": "./mc/1.14.4-wasm/"
+  "icon": "./assets/images/mc-icons/crimson-nylium-wasm.png",
+  "link": "./mc/1.16.5-wasm/"
  },
  {
   "title": "Eaglercraft 1.15.2",
@@ -84,11 +77,11 @@
   "link": "./mc/1.14.4/"
  },
  {
-  "title": "Eaglercraft 1.12.2",
-  "version": "1.12.2-u2",
-  "type": "js",
-  "icon": "./assets/images/mc-icons/grass.png",
-  "link": "./mc/1.12.2-offline/"
+  "title": "Eaglercraft 1.14.4 WASM",
+  "version": "1.14.4-u1-wasm",
+  "type": "wasm",
+  "icon": "./assets/images/mc-icons/pillager-head-wasm.png",
+  "link": "./mc/1.14.4-wasm/"
  },
  {
   "title": "Eaglercraft 1.13.2",
@@ -105,11 +98,25 @@
   "link": "./mc/1.13.2-wasm/"
  },
  {
+  "title": "Eaglercraft 1.12.2",
+  "version": "1.12.2-u2",
+  "type": "js",
+  "icon": "./assets/images/mc-icons/grass.png",
+  "link": "./mc/1.12.2-offline/"
+ },
+ {
   "title": "Eaglercraft 1.12.2 WASM",
   "version": "1.12.2-u2-wasm",
   "type": "wasm",
   "icon": "./assets/images/mc-icons/grass-wasm.png",
   "link": "./mc/1.12.2-wasm-offline/"
+ },
+ {
+  "title": "Eaglercraft 1.9.4 WASM",
+  "version": "1.9.4-wasm",
+  "type": "wasm",
+  "icon": "./assets/images/wiki-icons/chorus-flower-wasm.png",
+  "link": "./mc/1.9.4-wasm/"
  },
  {
   "title": "Eaglercraft 1.8.8",
@@ -119,11 +126,11 @@
   "link": "./mc/1.8.8-offline/"
  },
  {
-  "title": "Eaglercraft 1.9.4 WASM",
-  "version": "1.9.4-wasm",
+  "title": "Eaglercraft 1.8.8 WASM",
+  "version": "1.8.8-u53-wasm",
   "type": "wasm",
-  "icon": "./assets/images/wiki-icons/chorus-flower-wasm.png",
-  "link": "./mc/1.9.4-wasm/"
+  "icon": "./assets/images/mc-icons/dirt-wasm.png",
+  "link": "./mc/1.8.8-wasm-offline/"
  },
  {
   "title": "Eaglercraft 1.7.10",
@@ -138,13 +145,6 @@
   "type": "wasm",
   "icon": "./assets/images/wiki-icons/acacia-log-wasm.png",
   "link": "./mc/1.7.10-wasm/"
- },
- {
-  "title": "Eaglercraft 1.8.8 WASM",
-  "version": "1.8.8-u53-wasm",
-  "type": "wasm",
-  "icon": "./assets/images/mc-icons/dirt-wasm.png",
-  "link": "./mc/1.8.8-wasm-offline/"
  },
  {
   "title": "Eaglercraft 1.6.4",
@@ -300,19 +300,19 @@
   "active": false
  },
  {
+  "title": "Eaglercraft Beta 1.3 WASM",
+  "version": "b1.3-wasm",
+  "type": "wasm",
+  "icon": "./assets/images/wiki-icons/red-bed-wasm.png",
+  "link": "./mc/b1.3-wasm/"
+ },
+ {
   "title": "Eaglercraft Beta 1.1",
   "version": "b1.1_02-25w20a",
   "type": "js",
   "icon": "./assets/images/mc-icons/oak-leaves.png",
   "link": "./mc/b1.1-offline/",
   "active": false
- },
- {
-  "title": "Eaglercraft Beta 1.3 WASM",
-  "version": "b1.3-wasm",
-  "type": "wasm",
-  "icon": "./assets/images/wiki-icons/red-bed-wasm.png",
-  "link": "./mc/b1.3-wasm/"
  },
  {
   "title": "Eaglercraft Beta 1.0.2 WASM",
@@ -328,6 +328,13 @@
   "icon": "./assets/images/mc-icons/jack-o-lantern.png",
   "link": "./mc/a1.2.6-offline/",
   "active": false
+ },
+ {
+  "title": "Eaglercraft Alpha 1.2.6 WASM",
+  "version": "a1.2.6-wasm",
+  "type": "wasm",
+  "icon": "./assets/images/wiki-icons/jack-olantern-wasm.png",
+  "link": "./mc/a1.2.6-wasm/"
  },
  {
   "title": "Eaglercraft Alpha 1.0.16_02 WASM",
@@ -356,13 +363,6 @@
   "type": "js",
   "icon": "./assets/images/wiki-icons/redstone-ore.png",
   "link": "./mc/a1.0.1_01/"
- },
- {
-  "title": "Eaglercraft Classic 0.30 WASM",
-  "version": "c0.30-wasm",
-  "type": "wasm",
-  "icon": "./assets/images/mc-icons/tnt-wasm.png",
-  "link": "./mc/c0.30-offline/"
  },
  {
   "title": "Eaglercraft Indev 20100214",
@@ -398,6 +398,13 @@
   "type": "js",
   "icon": "./assets/images/wiki-icons/block-of-gold.png",
   "link": "./mc/4k/"
+ },
+ {
+  "title": "Eaglercraft Classic 0.30 WASM",
+  "version": "c0.30-wasm",
+  "type": "wasm",
+  "icon": "./assets/images/mc-icons/tnt-wasm.png",
+  "link": "./mc/c0.30-offline/"
  },
  {
   "title": "Eaglercraft Classic 0.0.25a_05 WASM",
@@ -505,6 +512,20 @@
   "link": "./mc/c0.0.11a-wasm/"
  },
  {
+  "title": "Eaglercraft rd-161348 WASM",
+  "version": "rd-161348-wasm",
+  "type": "wasm",
+  "icon": "./assets/images/wiki-icons/oak-log-wasm.png",
+  "link": "./mc/rd-161348-wasm/"
+ },
+ {
+  "title": "Eaglercraft rd-160052 WASM",
+  "version": "rd-160052-wasm",
+  "type": "wasm",
+  "icon": "./assets/images/wiki-icons/dirt-wasm.png",
+  "link": "./mc/rd-160052-wasm/"
+ },
+ {
   "title": "Eaglercraft rd-132328",
   "version": "rd-132328",
   "type": "js",
@@ -529,33 +550,12 @@
   "active": false
  },
  {
-  "title": "Eaglercraft rd-132328 WASM",
-  "version": "rd-132328-wasm",
+  "title": "Eaglercraft rd-132211 WASM",
+  "version": "rd-132211-wasm",
   "type": "wasm",
   "icon": "./assets/images/mc-icons/grass-old-wasm.png",
   "link": "./mc/rd-132211-wasm-offline/",
   "active": false
- },
- {
-  "title": "Eaglercraft Alpha 1.2.6 WASM",
-  "version": "a1.2.6-wasm",
-  "type": "wasm",
-  "icon": "./assets/images/wiki-icons/jack-olantern-wasm.png",
-  "link": "./mc/a1.2.6-wasm/"
- },
- {
-  "title": "Eaglercraft rd-161348 WASM",
-  "version": "rd-161348-wasm",
-  "type": "wasm",
-  "icon": "./assets/images/wiki-icons/oak-log-wasm.png",
-  "link": "./mc/rd-161348-wasm/"
- },
- {
-  "title": "Eaglercraft rd-160052 WASM",
-  "version": "rd-160052-wasm",
-  "type": "wasm",
-  "icon": "./assets/images/wiki-icons/dirt-wasm.png",
-  "link": "./mc/rd-160052-wasm/"
  },
  {
   "title": "Eaglercraft rd-131655 WASM",

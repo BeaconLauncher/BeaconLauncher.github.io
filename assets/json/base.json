@@ -72,7 +72,7 @@
  {
   "title": "Eaglercraft 1.16.5 WASM",
   "version": "1.16.5-u3-wasm",
-  "icon": "./assets/images/mc-icons/crimson-nylium-wasm.png",
+  "icon": "./assets/images/wiki-icons/ancient-debris-wasm.png",
   "link": "./mc/1.16.5-wasm/",
   "active": false
  },
@@ -86,7 +86,7 @@
  {
   "title": "Eaglercraft 1.15.2 WASM",
   "version": "1.15.2-wasm",
-  "icon": "./assets/images/wiki-icons/bee-wasm.png",
+  "icon": "./assets/images/wiki-icons/honey-block-wasm.png",
   "link": "./mc/1.15.2-wasm/",
   "active": false
  },
@@ -100,7 +100,7 @@
  {
   "title": "Eaglercraft 1.14.4 WASM",
   "version": "1.14.4-u1-wasm",
-  "icon": "./assets/images/mc-icons/pillager-head-wasm.png",
+  "icon": "./assets/images/wiki-icons/campfire-wasm.png",
   "link": "./mc/1.14.4-wasm/",
   "active": false
  },
@@ -289,7 +289,7 @@
  {
   "title": "Eaglercraft Beta 1.8.1 WASM",
   "version": "b1.8.1-wasm",
-  "icon": "./assets/images/wiki-icons/melon-wasm.png",
+  "icon": "./assets/images/wiki-icons/stone-bricks-wasm.png",
   "link": "./mc/b1.8.1-wasm/",
   "active": false
  },

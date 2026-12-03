@@ -79,6 +79,19 @@ async function cachedPak() {
 }
 
 async function downloadPak() {
+  const maxAttempts = 3;
+  for (let attempt = 1; ; attempt++) {
+    try {
+      return await downloadPakOnce();
+    } catch (err) {
+      if (attempt >= maxAttempts) throw err;
+      setStatus(String(err) + " — retrying (" + (attempt + 1) + "/" + maxAttempts + ")…");
+      await new Promise(r => setTimeout(r, 2000 * attempt));
+    }
+  }
+}
+
+async function downloadPakOnce() {
   setStatus("Downloading world data…");
   const response = await fetch(PAK_URL, { mode: "cors" });
   if (!response.ok) throw new Error("Pak download failed: HTTP " + response.status);

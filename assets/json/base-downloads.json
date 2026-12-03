@@ -259,7 +259,7 @@
   "title": "Eaglercraft Beta 1.8.1",
   "version": "b1.8.1",
   "type": "js",
-  "icon": "./assets/images/wiki-icons/iron-bars.png",
+  "icon": "./assets/images/wiki-icons/stone-bricks.png",
   "link": "./mc/b1.8.1/"
  },
  {
@@ -340,14 +340,14 @@
   "title": "Eaglercraft Alpha 1.0.16_02 WASM",
   "version": "a1.0.16_02-wasm",
   "type": "wasm",
-  "icon": "./assets/images/wiki-icons/oak-fence-wasm.png",
+  "icon": "./assets/images/wiki-icons/ice-wasm.png",
   "link": "./mc/a1.0.16_02-wasm/"
  },
  {
   "title": "Eaglercraft Alpha 1.0.6_03",
   "version": "a1.0.6_03",
   "type": "js",
-  "icon": "./assets/images/wiki-icons/diamond-ore.png",
+  "icon": "./assets/images/wiki-icons/cactus.png",
   "link": "./mc/a1.0.6_03/"
  },
  {
@@ -396,7 +396,7 @@
   "title": "Eaglercraft 4K",
   "version": "4k",
   "type": "js",
-  "icon": "./assets/images/wiki-icons/block-of-gold.png",
+  "icon": "./assets/images/wiki-icons/dirt.png",
   "link": "./mc/4k/"
  },
  {
@@ -410,7 +410,7 @@
   "title": "Eaglercraft Classic 0.0.25a_05 WASM",
   "version": "c0.0.25a_05-wasm",
   "type": "wasm",
-  "icon": "./assets/images/wiki-icons/mossy-cobblestone-wasm.png",
+  "icon": "./assets/images/wiki-icons/block-of-gold-wasm.png",
   "link": "./mc/c0.0.25a_05-wasm/"
  },
  {
@@ -515,7 +515,7 @@
   "title": "Eaglercraft rd-161348 WASM",
   "version": "rd-161348-wasm",
   "type": "wasm",
-  "icon": "./assets/images/wiki-icons/oak-log-wasm.png",
+  "icon": "./assets/images/wiki-icons/stone-wasm.png",
   "link": "./mc/rd-161348-wasm/"
  },
  {

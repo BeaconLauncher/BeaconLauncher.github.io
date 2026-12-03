@@ -24,7 +24,7 @@ def local_name(url):
     fn = url.rsplit("/", 1)[-1]
     fn = fn.replace("%28", "(").replace("%29", ")").replace("%27", "'")
     base = fn.rsplit(".", 1)[0]
-    base = re.sub(r"\((?:[NESWUD]+|item|texture)\)", "", base)
+    base = re.sub(r"\((?:[NESWUD]+|item|texture|inventory)\)", "", base)
     base = re.sub(r"_+", "_", base).strip("_")
     base = re.sub(r"(_JE\d+)*(_BE\d+)?$", "", base).strip("_")
     name = base.lower().replace("_", "-").replace(" ", "-").replace("'", "")

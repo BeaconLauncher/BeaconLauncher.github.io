@@ -1,4 +1,5 @@
 const CACHE = "cronus-v1";
+const PAK_KEY = "https://cronus.dutchducksdevelopment.workers.dev/pak";
 const COI_HEADERS = [
   ["Cross-Origin-Embedder-Policy", "require-corp"],
   ["Cross-Origin-Opener-Policy", "same-origin"]
@@ -12,6 +13,11 @@ self.addEventListener("fetch", (event) => {
   const request = event.request;
   if (request.method !== "GET") return;
   event.respondWith((async () => {
+    const url = new URL(request.url);
+    if (url.pathname.endsWith("/cronus.pak")) {
+      const pak = await caches.match(PAK_KEY);
+      if (pak) return pak;
+    }
     const cached = await caches.match(request);
     if (cached) return cached;
     let response;

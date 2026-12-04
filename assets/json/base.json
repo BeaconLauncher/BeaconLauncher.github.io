@@ -28,6 +28,13 @@
   "active": true
  },
  {
+  "title": "Cronus Bedrock (Official site)",
+  "version": "cronus",
+  "icon": "./assets/images/wiki-icons/cronus-bedrock.png",
+  "link": "https://eaglercraft.com/play?version=bedrock",
+  "active": true
+ },
+ {
   "title": "26.1.2 WASM",
   "version": "26.1.2-wasm",
   "icon": "./assets/images/mc-icons/tiny-chicken-wasm.png",

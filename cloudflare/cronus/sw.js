@@ -16,17 +16,21 @@ self.addEventListener("fetch", (event) => {
   if (r.method !== "GET") return;
   event.respondWith((async () => {
     const url = new URL(r.url);
-    if (url.pathname.endsWith("/cronus.pak")) {
-      const cache = await caches.open(CACHE);
-      const pak = await cache.match(PAK_KEY);
-      if (pak) return pak;
+    if (url.pathname === "/pak") {
       try {
-        const upstream = await fetch(PAK_KEY);
-        if (upstream.ok) {
-          event.waitUntil(cache.put(PAK_KEY, upstream.clone()));
-          return upstream;
-        }
-      } catch (err) {}
+        return await fetch(r);
+      } catch (err) {
+        return new Response("Pak fetch failed: " + err, { status: 502 });
+      }
+    }
+    if (url.pathname.endsWith("/cronus.pak")) {
+      const cached = await caches.open(CACHE).then(c => c.match(PAK_KEY));
+      if (cached) return cached;
+      try {
+        return await fetch(PAK_KEY);
+      } catch (err) {
+        return new Response("Pak fetch failed: " + err, { status: 502 });
+      }
     }
     const cached = await caches.match(r);
     if (cached) return cached;

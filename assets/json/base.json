@@ -14,6 +14,13 @@
   "active": true
  },
  {
+  "title": "Eaglercraft Bedrock WASM",
+  "version": "cronus-26.3-wasm",
+  "icon": "./assets/images/wiki-icons/bedrock-wasm.png",
+  "link": "https://cronus.dutchducksdevelopment.workers.dev",
+  "active": true
+ },
+ {
   "title": "26.1.2 WASM",
   "version": "26.1.2-wasm",
   "icon": "./assets/images/mc-icons/tiny-chicken-wasm.png",

@@ -1633,7 +1633,9 @@ async function openmc() {
 		location.href = gamelink;
 		return;
 	};
-	if (mode === "tab") {
+	if (mode === "tab" || (mode === "popup" && gamelink.indexOf("eaglercraft.com/play") !== -1)) {
+		// eaglercraft.com sends X-Frame-Options: DENY, so the popup/stealth
+		// cloak iframe gets blocked — open it as a real window instead
 		w = window.open(gamelink, "_blank");
 		if (w && stealthmodebox.checked) {
 			w.addEventListener('load', ()=> {

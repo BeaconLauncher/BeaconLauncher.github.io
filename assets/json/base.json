@@ -14,7 +14,14 @@
   "active": true
  },
  {
-  "title": "Eaglercraft Bedrock WASM",
+  "title": "Eaglercraft Bedrock WASM (Multiplayer but has ads)",
+  "version": "cronus-26.3-wasm",
+  "icon": "./assets/images/wiki-icons/bedrock-wasm.png",
+  "link": "https://eaglercraft.com/play?version=bedrock",
+  "active": true
+ },
+ {
+  "title": "Eaglercraft Bedrock WASM (No ads, Self-hosted, No multiplayer)",
   "version": "cronus-26.3-wasm",
   "icon": "./assets/images/wiki-icons/bedrock-wasm.png",
   "link": "https://cronus.dutchducksdevelopment.workers.dev",

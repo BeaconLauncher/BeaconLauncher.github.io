@@ -1,5 +1,5 @@
 const PAK_URL = "https://github.com/BeaconLauncher/BeaconLauncher.github.io/releases/download/cronus-v1/cronus.pak";
-const EXTRA_URL = "";
+const EXTRA_URL = "https://cdn.eaglercraft.net/objects/dl/bedrock/cronus-extra-880faeed.pak";
 
 export default {
   async fetch(request, env) {

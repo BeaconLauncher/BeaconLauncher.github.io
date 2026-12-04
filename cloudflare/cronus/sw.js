@@ -1,5 +1,3 @@
-const CACHE = "cronus-v1";
-const PAK_KEY = new URL("/pak", self.location.origin).href;
 const COI_HEADERS = [
   ["Cross-Origin-Embedder-Policy", "require-corp"],
   ["Cross-Origin-Opener-Policy", "same-origin"],
@@ -16,18 +14,9 @@ self.addEventListener("fetch", (event) => {
   if (r.method !== "GET") return;
   event.respondWith((async () => {
     const url = new URL(r.url);
-    if (url.pathname === "/pak") {
+    if (/\.pak$/.test(url.pathname)) {
       try {
         return await fetch(r);
-      } catch (err) {
-        return new Response("Pak fetch failed: " + err, { status: 502 });
-      }
-    }
-    if (url.pathname.endsWith("/cronus.pak")) {
-      const cached = await caches.open(CACHE).then(c => c.match(PAK_KEY));
-      if (cached) return cached;
-      try {
-        return await fetch(PAK_KEY);
       } catch (err) {
         return new Response("Pak fetch failed: " + err, { status: 502 });
       }

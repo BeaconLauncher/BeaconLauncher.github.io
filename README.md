@@ -3,8 +3,10 @@
  A minecraft themed launcher for Eaglercraft!<br>
  Containing some of the best clients all in one place!
 
+
+
 > [!IMPORTANT]
-> This website is currently hosted at [beaconlauncher.online](http://www.beaconlauncher.online) <br>
+> This website is currently hosted at [a temporary domain](https://beaconlauncher-temp.vercel.app) because my paid domain has some issues. i expect this to be over in less than a week (as of december 5th, 2026) <br>
 > The domain will change again in a year (November 18th 2027).
 
 > [!WARNING]

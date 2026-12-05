@@ -14,6 +14,13 @@
   "link": "./mc/26.2-wasm/"
  },
  {
+  "title": "Eaglercraft Bedrock WASM (Very big zip)",
+  "version": "cronus-26.3-wasm",
+  "type": "wasm",
+  "icon": "./assets/images/wiki-icons/bedrock-wasm.png",
+  "link": "https://github.com/DutchDucksDevelopment/close-to-offline-cronus/releases/download/cronus-offline/Semi-Offline-Cronus.zip"
+ },
+ {
   "title": "26.1.2 WASM",
   "version": "26.1.2-wasm",
   "type": "wasm",

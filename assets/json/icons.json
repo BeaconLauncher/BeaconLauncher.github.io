@@ -18,5 +18,8 @@
     "./assets/images/mc-icons/end-stone.png",
     "./assets/images/mc-icons/sticky-piston.png",
     "./assets/images/mc-icons/tnt.png",
-    "./assets/images/mc-icons/command-block.png"
+    "./assets/images/mc-icons/command-block.png",
+    "./assets/images/mc-icons/bedrock.png",
+    "./assets/images/wiki-icons/crafting-table.png",
+    "./assets/images/wiki-icons/bookshelf.png"
 ]

@@ -911,6 +911,10 @@ function generatedownloads() {
             patchnote.addEventListener("click", () => {
 				const link = document.createElement('a'); 
 				link.href = note.link + "index.html";
+				if (note.link.startsWith("https://")) {
+					window.open(note.link, "_blank")
+					return
+				}
 				link.download = note.title + " " + note.version + '.html'; // Forces download
 				document.body.appendChild(link);
 				link.click();

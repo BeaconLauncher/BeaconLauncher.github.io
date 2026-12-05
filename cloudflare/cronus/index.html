@@ -6,122 +6,17 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <style>
   :root { color-scheme: dark; }
-  html, body { height: 100%; }
-  body { margin: 0; background: #1d1d21; color: #eee; font-family: monospace; font-size: 16px; }
-  #menu { min-height: 100vh; display: flex; align-items: center; justify-content: center; }
-  .box { width: min(560px, 90vw); text-align: center; }
-  h1 { font-size: 22px; margin: 0 0 6px; }
-  #status { color: #aaa; margin: 10px 0 18px; min-height: 20px; }
-  #launch {
-    display: none; font: inherit; cursor: pointer;
-    padding: 14px 34px; font-size: 20px; letter-spacing: 1px;
-    color: #fff; background: #2f7d31; border: 2px solid #4caf50; border-radius: 4px;
-  }
-  #launch:hover { background: #3a9640; }
-  #newtab { display: none; margin-top: 14px; font-size: 13px; }
-  #warn { display: none; margin-top: 18px; padding: 10px; border: 2px solid #b36a00; background: #2a2000; color: #ffd28a; font-size: 14px; }
-  #frame { display: none; width: 100vw; height: 100vh; border: 0; background: #000; }
-  #fsbtn {
-    display: none; position: fixed; right: 12px; bottom: 12px; z-index: 10;
-    font: inherit; font-size: 14px; cursor: pointer; padding: 8px 14px;
-    color: #fff; background: rgba(0,0,0,.65); border: 1px solid #555; border-radius: 4px;
-  }
+  body { margin: 0; min-height: 100vh; display: flex; align-items: center; justify-content: center;
+         background: #1d1d21; color: #eee; font-family: monospace; font-size: 15px; }
   a { color: #7ec8ff; }
 </style>
 </head>
 <body>
-<div id="menu">
-  <div class="box">
-    <h1>Cronus — Eaglercraft Bedrock</h1>
-    <div id="status">Starting…</div>
-    <button id="launch">▶ LAUNCH CRONUS</button>
-    <div id="newtab"><a href="./game/cronus.html" target="_blank" rel="noopener">open in a normal tab instead</a></div>
-    <div id="warn"></div>
-  </div>
-</div>
-<iframe id="frame" allowfullscreen></iframe>
-<button id="fsbtn" title="Return to fullscreen">⛶ Fullscreen</button>
+<p>Opening Cronus… <a href="./game/cronus.html">click here if nothing happens</a></p>
 <script>
-const APP_URL = "./game/cronus.html";
-const SW_URL = "./sw.js";
-const RELOAD_KEY = "cronus-coi-reload";
-
-const statusEl = document.getElementById("status");
-const warnEl = document.getElementById("warn");
-const menuEl = document.getElementById("menu");
-const frameEl = document.getElementById("frame");
-const launchBtn = document.getElementById("launch");
-const newtabEl = document.getElementById("newtab");
-const fsBtn = document.getElementById("fsbtn");
-
-function setStatus(text) { statusEl.textContent = text; }
-function warn(html) { warnEl.innerHTML = html; warnEl.style.display = "block"; }
-
-function isFullscreen() {
-  return document.fullscreenElement || document.webkitFullscreenElement;
-}
-
-function enterFullscreen() {
-  const el = document.documentElement;
-  const fn = el.requestFullscreen || el.webkitRequestFullscreen;
-  if (fn) { try { const p = fn.call(el); if (p && p.catch) p.catch(() => {}); } catch (e) {} }
-}
-
-async function isolate() {
-  if (crossOriginIsolated) { sessionStorage.removeItem(RELOAD_KEY); return true; }
-  if (!("serviceWorker" in navigator)) {
-    warn("This browser cannot become cross-origin isolated, which Cronus requires. Try Chrome or Firefox.");
-    return false;
-  }
-  await navigator.serviceWorker.register(SW_URL, { scope: "/" });
-  if (!sessionStorage.getItem(RELOAD_KEY)) {
-    sessionStorage.setItem(RELOAD_KEY, "1");
-    location.reload();
-    return false;
-  }
-  await navigator.serviceWorker.ready;
-  if (!crossOriginIsolated) {
-    warn("The page is not cross-origin isolated. The <code>_headers</code> file must be deployed " +
-         "alongside this page (Workers assets apply it automatically). Check the deployment, or " +
-         "inspect the response headers for <code>Cross-Origin-Opener-Policy</code>.");
-    return false;
-  }
-  return true;
-}
-
-let booted = false;
-
-launchBtn.addEventListener("click", () => {
-  booted = true;
-  // Fullscreen must be requested inside the same user gesture that starts the
-  // game, and never across a navigation — so the game loads in an iframe and
-  // this page (already fullscreen) simply hosts it.
-  enterFullscreen();
-  menuEl.style.display = "none";
-  frameEl.style.display = "block";
-  frameEl.src = APP_URL;
-});
-
-document.addEventListener("fullscreenchange", updateFsBtn);
-document.addEventListener("webkitfullscreenchange", updateFsBtn);
-function updateFsBtn() {
-  fsBtn.style.display = (booted && !isFullscreen()) ? "block" : "none";
-}
-
-fsBtn.addEventListener("click", enterFullscreen);
-
-(async () => {
-  try {
-    setStatus("Preparing…");
-    if (!(await isolate())) return;
-    setStatus("Ready.");
-    launchBtn.style.display = "inline-block";
-    newtabEl.style.display = "block";
-  } catch (err) {
-    setStatus("Error");
-    warn(String(err));
-  }
-})();
+  // straight navigation — no iframe, no menu; query params (?pak/?extra/?proxy/?music/…)
+  // are passed through so the game page can be configured the same way
+  location.replace("./game/cronus.html" + location.search + location.hash);
 </script>
 </body>
 </html>

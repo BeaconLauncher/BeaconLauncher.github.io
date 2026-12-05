@@ -1,11 +1,11 @@
 const PAK_URL = "https://github.com/BeaconLauncher/BeaconLauncher.github.io/releases/download/cronus-v1/cronus.pak";
-const EXTRA_URL = "https://cdn.eaglercraft.net/objects/dl/bedrock/cronus-extra-880faeed.pak";
+const EXTRA_URL = "https://cdn.eaglercraft.net/objects/dl/bedrock/cronus-extra-4a9480db.pak";
 // The game probes bytes 0-15 of the extra pak on every boot to validate the
 // build stamp (checkExtra). The stamp is plain ASCII text equal to the
-// expected version string, so answer it from a constant instead of paying a
-// round-trip to cdn.eaglercraft.net on each launch.
-const EXTRA_STAMP = "f003498bdc08d0a6";
-const EXTRA_SIZE = 79242402;
+// expected version string. Answer it from the edge cache instead of paying a
+// round-trip to cdn.eaglercraft.net on each launch. The CDN object names are
+// content-addressed (cronus-extra-<sha8>.pak), so a new build gets a new URL
+// and this cache can never go stale — no edits needed on version bumps.
 
 export default {
   async fetch(request, env) {
@@ -27,14 +27,7 @@ export default {
     if (p === "/pak" || p === "/game/cronus.pak") return proxy(request, PAK_URL);
     if (p === "/game/cronus-extra.pak" || p.startsWith("/dl/bedrock/")) {
       if ((request.headers.get("Range") || "").replace(/\s/g, "") === "bytes=0-15") {
-        return new Response(EXTRA_STAMP, { status: 206, headers: {
-          ...CORS,
-          "Content-Type": "application/octet-stream",
-          "Content-Range": `bytes 0-15/${EXTRA_SIZE}`,
-          "Content-Length": "16",
-          "Accept-Ranges": "bytes",
-          "Cache-Control": "public, max-age=86400"
-        }});
+        return extraStamp(request);
       }
       return proxy(request, EXTRA_URL);
     }
@@ -43,6 +36,40 @@ export default {
 };
 
 const CORS = { "Access-Control-Allow-Origin": "*" };
+
+// Answer the boot-time Range: bytes=0-15 probe for the extra pak from the
+// edge cache; fall back to the CDN proxy if anything goes wrong.
+async function extraStamp(request) {
+  const cache = caches.default;
+  const key = new Request(EXTRA_URL + "?cronus-stamp=1", { method: "GET" });
+  try {
+    let hit = await cache.match(key);
+    if (!hit) {
+      const up = await fetch(EXTRA_URL, { headers: { Range: "bytes=0-15" } });
+      if (up.status !== 206) return proxy(request, EXTRA_URL);
+      const stamp = await up.text();
+      const m = /\/(\d+)\s*$/.exec(up.headers.get("Content-Range") || "");
+      hit = new Response(stamp, { headers: {
+        "Cache-Control": "public, max-age=86400",
+        "X-Cronus-Stamp": stamp,
+        "X-Cronus-Total": m ? m[1] : "0"
+      }});
+      await cache.put(key, hit.clone());
+    }
+    const stamp = hit.headers.get("X-Cronus-Stamp") || "";
+    const total = hit.headers.get("X-Cronus-Total") || "0";
+    return new Response(stamp, { status: 206, headers: {
+      ...CORS,
+      "Content-Type": "application/octet-stream",
+      "Content-Range": `bytes 0-15/${total}`,
+      "Content-Length": String(stamp.length),
+      "Accept-Ranges": "bytes",
+      "Cache-Control": "public, max-age=86400"
+    }});
+  } catch (err) {
+    return proxy(request, EXTRA_URL);
+  }
+}
 
 async function relay(request, sub) {
   const kind = sub.split("/")[0];

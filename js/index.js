@@ -1561,66 +1561,9 @@ function cloakpage(href) {
     return '<!DOCTYPE html><html><head><meta charset="UTF-8"><title>Beacon Launcher</title><style>html,body,iframe{margin:0;padding:0;border:0;width:100%;height:100%;overflow:hidden;background:#000}</style></head><body><iframe src="' + href + '" allowfullscreen allow="fullscreen; autoplay; clipboard-write; gamepad"></iframe></body></html>';
 };
 
-// --- Self-hosted Cronus: wipe the page and run the game in a fullscreen iframe ---
+// --- Self-hosted Cronus: opened like any other version, the worker's own
+// loader page handles COI/fullscreen (top-level windows only) ---
 const CRONUS_HOST = "cronus.dutchducksdevelopment.workers.dev";
-
-function cronusFrame(url) {
-	// top page must be cross-origin isolated for the worker's game to boot;
-	// fullscreen only sticks if requested inside this click gesture
-	const root = document.documentElement;
-	const fsreq = root.requestFullscreen || root.webkitRequestFullscreen;
-	if (fsreq) { try { const p = fsreq.call(root); if (p && p.catch) p.catch(() => {}); } catch (e) {} }
-	document.body.innerHTML = "";
-	const f = document.createElement("iframe");
-	f.setAttribute("allowfullscreen", "");
-	// required so a COEP require-corp top page may embed this cross-origin
-	// frame in Chrome (Firefox/Safari are covered by CORP on the worker)
-	if ("credentialless" in f) f.setAttribute("credentialless", "");
-	f.allow = "fullscreen; autoplay; clipboard-write; gamepad";
-	f.style.cssText = "position:fixed;inset:0;width:100vw;height:100vh;border:0;background:#000;z-index:2147483647";
-	f.src = url;
-	document.body.appendChild(f);
-	const btn = document.createElement("button");
-	btn.textContent = "\u26f6 Fullscreen";
-	btn.style.cssText = "position:fixed;right:12px;bottom:12px;z-index:2147483647;padding:8px 14px;font:14px monospace;color:#fff;background:rgba(0,0,0,.65);border:1px solid #555;border-radius:4px;cursor:pointer;display:none";
-	btn.addEventListener("click", () => {
-		const r = document.documentElement.requestFullscreen || document.documentElement.webkitRequestFullscreen;
-		if (r) { try { const p = r.call(document.documentElement); if (p && p.catch) p.catch(() => {}); } catch (e) {} }
-	});
-	document.body.appendChild(btn);
-	const upd = () => { btn.style.display = (document.fullscreenElement || document.webkitFullscreenElement) ? "none" : "block"; };
-	document.addEventListener("fullscreenchange", upd);
-	document.addEventListener("webkitfullscreenchange", upd);
-	upd();
-}
-
-async function launchCronusSelfHosted(link) {
-	const target = new URL(link);
-	if (target.pathname === "/" || target.pathname === "") target.pathname = "/game/cronus.html";
-	const url = target.href;
-	if (!crossOriginIsolated) {
-		if ("serviceWorker" in navigator) {
-			try {
-				await navigator.serviceWorker.register("./coi-sw.js", { scope: "./" });
-				await navigator.serviceWorker.ready;
-				sessionStorage.setItem("cronus-launch", url);
-				location.reload();
-				return;
-			} catch (e) { console.error(e); }
-		}
-		location.href = url; // fallback: the worker's own loader page handles COI
-		return;
-	}
-	cronusFrame(url);
-}
-
-(async () => {
-	const pending = sessionStorage.getItem("cronus-launch");
-	if (pending) {
-		sessionStorage.removeItem("cronus-launch");
-		if (crossOriginIsolated) cronusFrame(pending);
-	}
-})();
 
 async function openmc() {		
 	if (!localStorage.getItem("notfirstrun")) {
@@ -1629,10 +1572,6 @@ async function openmc() {
 		}).catch(console.error);
 	}
 	localStorage.setItem("notfirstrun", true)
-	if (gamelink && gamelink.indexOf(CRONUS_HOST) !== -1) {
-		launchCronusSelfHosted(gamelink);
-		return;
-	};
 	const mode = localStorage.getItem("launchmode") || "same";
 	const popupfeatures = "popup,width=1280,height=720";
 	let w = null;
@@ -1640,9 +1579,10 @@ async function openmc() {
 		location.href = gamelink;
 		return;
 	};
-	if (mode === "tab" || (mode === "popup" && gamelink.indexOf("eaglercraft.com/play") !== -1)) {
+	if (mode === "tab" || (mode === "popup" && (gamelink.indexOf("eaglercraft.com/play") !== -1 || gamelink.indexOf(CRONUS_HOST) !== -1))) {
 		// eaglercraft.com sends X-Frame-Options: DENY, so the popup/stealth
-		// cloak iframe gets blocked — open it as a real window instead
+		// cloak iframe gets blocked; the Cronus worker needs a top-level
+		// window for crossOriginIsolated — open both as real windows instead
 		w = window.open(gamelink, "_blank");
 		if (w && stealthmodebox.checked) {
 			w.addEventListener('load', ()=> {

@@ -21,6 +21,8 @@
 <hr>
 
  ## Versions
+ __v1.6.5__ - Added 57 new versions and 53 offline versions <br>
+ __v1.6.4__ - Added a second mod menu with mods from Eaglerinth <br>
  __v1.6.3__ - Added a resource pack menu where you can download or upload resource packs <br>
  __v1.6.2__ - Added themes, more open game options and ambient music <br>
  __v1.6.1__ - Added a stats tab <br>

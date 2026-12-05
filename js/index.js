@@ -1573,6 +1573,9 @@ function cronusFrame(url) {
 	document.body.innerHTML = "";
 	const f = document.createElement("iframe");
 	f.setAttribute("allowfullscreen", "");
+	// required so a COEP require-corp top page may embed this cross-origin
+	// frame in Chrome (Firefox/Safari are covered by CORP on the worker)
+	if ("credentialless" in f) f.setAttribute("credentialless", "");
 	f.allow = "fullscreen; autoplay; clipboard-write; gamepad";
 	f.style.cssText = "position:fixed;inset:0;width:100vw;height:100vh;border:0;background:#000;z-index:2147483647";
 	f.src = url;

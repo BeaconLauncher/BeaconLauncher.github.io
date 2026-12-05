@@ -1,9 +1,9 @@
 const PAK_URL = "https://github.com/BeaconLauncher/BeaconLauncher.github.io/releases/download/cronus-v1/cronus.pak";
-const EXTRA_URL = "https://cdn.eaglercraft.net/objects/dl/bedrock/cronus-extra-4a9480db.pak";
+const EXTRA_URL = "https://github.com/BeaconLauncher/BeaconLauncher.github.io/releases/download/cronus-v1/cronus-extra.pak";
 // The game probes bytes 0-15 of the extra pak on every boot to validate the
 // build stamp (checkExtra). The stamp is plain ASCII text equal to the
 // expected version string. Answer it from the edge cache instead of paying a
-// round-trip to cdn.eaglercraft.net on each launch. The CDN object names are
+// round-trip on each launch. The CDN object names are
 // content-addressed (cronus-extra-<sha8>.pak), so a new build gets a new URL
 // and this cache can never go stale — no edits needed on version bumps.
 

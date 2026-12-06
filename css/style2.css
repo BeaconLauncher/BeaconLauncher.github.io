@@ -709,6 +709,10 @@ hr {
     cursor: pointer;
 }
 
+.installationBox:hover {
+    background-color: var(--ui-main-light);
+}
+
 .installationBox:checked {
   background-color: var(--ui-select);
 }

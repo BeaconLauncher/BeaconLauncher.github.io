@@ -1,0 +1,1 @@
+globalThis.WEBCRAFT_RELEASE={"release":"0134bd261b2da5db077e","manifest":{"url":"/assets/ef1dc337a1508f0df296e58411da0e1152c0544f10435a9355a8310fe79993a0.json","bytes":144588,"sha256":"ef1dc337a1508f0df296e58411da0e1152c0544f10435a9355a8310fe79993a0"},"protectDownloads":false,"defaultEdition":"durango","editions":["browser","xbox360","ps3","durango","orbis","vita","windows64"]};

@@ -21,6 +21,13 @@
        "active": true
     },
     {
+       "title": "Eaglercraft Xbox One",
+       "version": "u17",
+       "icon": "./assets/images/mc-icons/dirt-wasm.png",
+       "link": "https://lce-xb1.dutchducksdevelopment.workers.dev/",
+       "active": true
+    },
+    {
 		"title": "MCPE",
 		"version": "a0.6.1",
 		"icon": "./assets/images/mc-icons/grass.png",

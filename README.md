@@ -6,15 +6,15 @@
 
 
 > [!IMPORTANT]
-> This website is currently hosted at [a temporary domain](https://beaconlauncher-temp.vercel.app) because my paid domain has some issues. i expect this to be over in less than a week (as of december 5th, 2026) <br>
-> The domain will change again in a year (November 18th 2027).
+> The website is back up, but at another domain. [beaconlauncher.r0binh00d.online](https://beaconlauncher.r0binh00d.online)
 
 > [!WARNING]
 > I used generative AI to assist with:
-> - the server list
-> - backend servers/workers
-> - porting Eaglercraft versions from gx launcher
-> - porting features from StarlightGG
+> - The server list
+> - Backend servers/workers
+> - Porting Eaglercraft versions from gx launcher
+> - Porting features from StarlightGG
+> - Debugging
 
 <hr>
 
@@ -99,5 +99,5 @@
 <hr>
 
 ## Domains
-- [beaconlauncher.online](https://beaconlauncher.online) (1 year contract, after 1 year the domain will change) <br>
+- [beaconlauncher.r0binh00d.online](https://beaconlauncher.r0binh00d.online) <br>
 - [Tor domain](http://w32434d7wcfswwo2zlt36kr5rk6avnxdqofyjfgxzu5nqiqmwodgvnyd.onion/bl/tor) (minimal ui but has all versions, not 100% up) <br>

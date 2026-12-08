@@ -84,13 +84,6 @@
   "active": false
  },
  {
-  "title": "Eaglercraft 1.16.1 WASM",
-  "version": "1.16.1-wasm",
-  "icon": "./assets/images/wiki-icons/ancient-debris-wasm.png",
-  "link": "./mc/1.16.1/",
-  "active": false
- },
- {
   "title": "Eaglercraft 1.15.2",
   "version": "1.15.2",
   "icon": "./assets/images/wiki-icons/honey-block.png",

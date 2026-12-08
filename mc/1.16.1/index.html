@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html style="width:100%;height:100%;background-color:black;">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0" />
+		<meta name="description" content="Eaglercraft 1.16.1 play Minecraft 1.16.1 in your browser" />
+		<meta name="keywords" content="eaglercraft, minecraft, 1.16, 1.16.1" />
+		<title>Eaglercraft 1.16.1</title>
+		<meta property="og:locale" content="en-US" />
+		<meta property="og:type" content="website" />
+		<meta property="og:title" content="Eaglercraft 1.16.1" />
+		<meta property="og:description" content="play Minecraft 1.16.1 in your browser" />
+		<link type="image/png" rel="shortcut icon" href="favicon.png" />
+		<script type="text/javascript">
+			"use strict";
+			window.addEventListener("load", async function() {
+				const h = window.location.hostname.toLowerCase().replace(/\.$/, "");
+				if(false) {
+					alert("This game can only be played at https://starified.dev/\n\nThis page is on: " + (h || "(no host name)") + "\nFull address: " + String(window.location.href).slice(0, 300) + "\n\nIf you think this is a mistake, send a screenshot of this message.");
+				}else if(window.location.href.indexOf("file:") === 0) {
+					alert("HTTP please, do not open this file locally, run a local HTTP server and load it via HTTP");
+				}else if(typeof WebAssembly.Suspending === "undefined") {
+					alert("JSPI is not enabled, please enable it in chrome://flags");
+				}else {
+					const splash = document.createElement("div");
+					splash.style.width = "100%";
+					splash.style.height = "100%";
+					splash.style.imageRendering = "pixelated";
+					splash.style.background = "center / contain no-repeat url(splash.png), 0px 0px / 1000000% 1000000% no-repeat url(splash.png) white";
+					document.body.appendChild(splash);
+				
+					console.log("Downloading assets.epk...");
+					var assetsEPK;
+					try {
+						assetsEPK = new Uint8Array(await fetch("assets.epk").then(resp => resp.arrayBuffer()));
+					}catch(ex) {
+						alert("Could not download assets.epk!");
+						console.error("Could not download assets.epk!");
+						console.error(ex);
+						return;
+					}
+					console.log("Downloaded " + assetsEPK.length + " byte file");
+
+					// 1.16 port: the languages other than English, mounted where the bundled client (epw_src.txt) mounts them
+					var langEPK = null;
+					try {
+						langEPK = new Uint8Array(await fetch("lang.tmp.epk").then(resp => {
+							if(!resp.ok) throw new Error("HTTP " + resp.status);
+							return resp.arrayBuffer();
+						}));
+						console.log("Downloaded " + langEPK.length + " byte language file");
+					}catch(ex) {
+						console.error("Could not download lang.tmp.epk, only English is available");
+						console.error(ex);
+					}
+
+					const relayId = Math.floor(Math.random() * 3);
+					const eaglercraftXOpts = {
+						demoMode: false,
+						localesURI: "lang/",
+						musicURI: "sounds/",
+						worldsDB: "worlds",
+						servers: [
+							{ addr: "ws://127.0.0.1:25577/", name: "Local test server" }
+						],
+						relays: [
+							{ addr: "wss://relay.deev.is/", comment: "lax1dude relay #1", primary: relayId === 0 },
+							{ addr: "wss://relay.lax1dude.net/", comment: "lax1dude relay #2", primary: relayId === 1 },
+							{ addr: "wss://relay.shhnowisnottheti.me/", comment: "ayunami relay #1", primary: relayId === 2 }
+						]
+					};
+					
+					window.__eaglercraftXLoaderContext = {
+						getEaglercraftXOpts: function() {
+							return eaglercraftXOpts;
+						},
+						getEagRuntimeJSURL: function() {
+							return "eagruntime.js";
+						},
+						getClassesWASMURL: function() {
+							return "classes.wasm";
+						},
+						getClassesDeobfWASMURL: function() {
+							return null;
+						},
+						getClassesTEADBGURL: function() {
+							return null;
+						},
+						getEPKFiles: function() {
+							var epks = [{
+								name: "assets.epk",
+								path: "",
+								data: assetsEPK
+							}];
+							if(langEPK) {
+								epks.push({
+									name: "lang.tmp.epk",
+									path: "assets/minecraft/lang/",
+									data: langEPK
+								});
+							}
+							return epks;
+						},
+						getRootElement: function() {
+							return document.body;
+						},
+						getMainArgs: function() {
+							return [];
+						},
+						getImageURL: function(idx) {
+							switch(idx) {
+							case 0:
+								return "splash.png";
+							case 1:
+								return "pressAnyKey.png";
+							case 2:
+								return "crashLogo.png";
+							case 3:
+								return "favicon.png";
+							default:
+								return null;
+							}
+						},
+						runMain: function(fn) {
+							setTimeout(fn, 10);
+						}
+					};
+
+					var q = window.location.search;
+					if((typeof q === "string") && q[0] === "?" && (typeof URLSearchParams !== "undefined")) {
+						q = new URLSearchParams(q);
+						var s = q.get("server");
+						if(s) eaglercraftXOpts.joinServer = s;
+					}
+					
+					const scriptElement = document.createElement("script");
+					scriptElement.type = "text/javascript";
+					scriptElement.src = "eagruntime.js";
+					document.head.appendChild(scriptElement);
+				}
+			});
+		</script>
+	</head>
+	<body style="margin:0px;width:100%;height:100%;overflow:hidden;background-color:black;" id="game_frame"></body>
+</html>

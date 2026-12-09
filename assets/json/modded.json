@@ -1,90 +1,93 @@
 [
 	{
+       "title": "Modded 26.3 WASM",
+       "version": "26.3-wasm",
+       "icon": "./assets/images/mc-icons/poplar-log-wasm.png",
+       "link": "./mc/modded-26.3",
+       "active": true
+    },
+	{
        "title": "Chromium Client WASM",
        "version": "26.2-u1-wasm",
        "icon": "./assets/images/icons/chrome.png",
        "link": "./mc/chromium-client",
-       "active": true,
-       "download": false
+       "active": true
     },
     {
        "title": "Eaglercraft Ranked",
        "version": "26.2",
        "icon": "./assets/images/icons/ranked.png",
        "link": "./mc/ranked-26.2",
-       "active": false,
-       "download": false
+       "active": false
     },
     {
        "title": "EaglyMC",
        "version": "1.20-u7",
        "icon": "./assets/images/icons/eaglymc.png",
        "link": "./mc/EaglyMC",
-       "active": false,
-       "download": true
+       "active": false
     },
     {
        "title": "Eclipse Client",
        "version": "1.19-1.0.8-wasm",
        "icon": "./assets/images/icons/norshare.png",
        "link": "./mc/eclipse/",
-       "active": false,
-       "download": false
+       "active": false
+    },
+    {
+       "title": "Aether Mod WASM",
+       "version": "1.14.4-wasm",
+       "icon": "./assets/images/mc-icons/aether-grass.png",
+       "link": "./mc/Aether/",
+       "active": false
     },
     {
        "title": "Larp Client WASM",
        "version": "1.14.4-u1-wasm",
        "icon": "./assets/images/icons/larp.png",
        "link": "./mc/larp-client-1.14.4/",
-       "active": false,
-       "download": true
+       "active": false
     },
     {
        "title": "Pixel Client",
        "version": "1.12.2-v3.0.0",
        "icon": "./assets/images/icons/pixelclient.png",
        "link": "./mc/pixelclient-1.12.2/",
-       "active": false,
-       "download": true
+       "active": false
     },
     {
        "title": "Pixel Client WASM",
        "version": "1.12.2-v3.0.0-wasm",
        "icon": "./assets/images/icons/pixelclient-wasm.png",
        "link": "./mc/pixelclient-1.12.2-wasm/",
-       "active": false,
-       "download": true
+       "active": false
     },
     {
        "title": "Tuff Client",
        "version": "1.12.2-v1.1UT15",
        "icon": "./assets/images/mc-icons/tuff.png",
        "link": "./mc/tuffclient/",
-       "active": true,
-       "download": true
+       "active": true
     },
     {
        "title": "Tuff Client WASM",
        "version": "1.12.2-v1.1UT15-WASM",
        "icon": "./assets/images/mc-icons/tuff-wasm.png",
        "link": "./mc/tuffclient-wasm/",
-       "active": true,
-       "download": true
+       "active": true
     },    
     {
        "title": "EaglercraftL 1.9.4",
        "version": "1.9.4",
        "icon": "./assets/images/mc-icons/chorus-flower.png",
-       "link": "./mc/1.9.4/",
-       "active": false
+       "link": "./mc/1.9.4/"
     },
     {
        "title": "Eaglerforge",
        "version": "1.8.8-v1.3.2",
        "icon": "./assets/images/icons/eaglerforge.png",
        "link": "./mc/eaglerforge/",
-       "active": true,
-       "download": false
+       "active": true
     },
     {
        "title": "Astra Client",

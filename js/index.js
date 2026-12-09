@@ -826,6 +826,7 @@ const externalmenu = document.getElementById("externalmenu");
 function generatenotes() {
 	document.getElementById("p").parentElement.innerHTML = "<input class=\"versionBox\" type=\"checkbox\" onchange=\"sortnote('game')\" checked><p id=\"gameselect\">Game Releases</p><input class=\"versionBox\" type=\"checkbox\" onchange=\"sortnote('site')\" checked><p id=\"siteselect\" >Site Releases</p><input id=\"hotfixselect\" class=\"versionBox\" type=\"checkbox\" onchange=\"sortnote('hotfix')\" checked><p id=\"p\">Hotfixes</p>";
     fetch("./assets/json/patchnotes.json").then((response) => response.json()).then((data) => {
+        while (notes.firstChild) {notes.removeChild(notes.firstChild)};
         data.forEach((note) => {
             const patchnote = document.createElement("div");
             patchnote.className = "patchnote";
@@ -901,6 +902,7 @@ function generatedownloads() {
     document.getElementById("p").style.display = "none";
     removesort.style.display = "none";
     fetch(jsonedition).then((response) => response.json()).then((data) => {
+        while (notes.firstChild) {notes.removeChild(notes.firstChild)};
         data.forEach((note) => {
             const patchnote = document.createElement("div");
             patchnote.className = "patchnote";

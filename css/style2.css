@@ -1225,17 +1225,31 @@ hr {
 .dropdownMenu {
     position: absolute;
     left: 1vw;
+    bottom: 4.5vw;
+    width: 27vw;
+    max-height: 35vw;
+    display: flex;
+    flex-direction: column-reverse;
+    overflow-y: auto;
+    overflow-x: hidden;
+    z-index: 999;
     transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+}
+
+.dropdownMenu::-webkit-scrollbar {
+    display: none;
 }
 
 .dropdownOptions {
-    position: absolute;
+    position: relative;
+    flex-shrink: 0;
     display: flex;
     height: 5vw;
-    width: 27vw;
+    width: 100%;
     align-items: center;
     background-color: var(--ui-main-dark);
-    z-index: 999;
     font-size: 1.1vw;
 }
 

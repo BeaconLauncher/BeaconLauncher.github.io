@@ -182,9 +182,7 @@ function generateprofile(game) {
 
 // Generate Game Options
 const dropdown = document.getElementById("dropdn");
-let margincount = 0;
 function generategames(path) {
-    margincount = 0;
     if (localStorage.getItem("customlaunchers")) {
         let gamepath;
         if (path === "./assets/json/base.json") {gamepath = "basegame"};
@@ -225,7 +223,6 @@ function generatelauncheroptions(path, game, gamepath) {
 
         const gameoption = document.createElement("div");
         gameoption.className = "dropdownOptions";
-        gameoption.style.bottom = margincount + "vw";
         gameoption.addEventListener("click", () => {
             document.getElementById('gametitle').innerHTML = game.title;
             if (game.custom) {document.getElementById('gametitle').innerHTML = game.title.slice(4)};
@@ -258,7 +255,6 @@ function generatelauncheroptions(path, game, gamepath) {
         gameoptioninner.appendChild(gameoptiontext);
         gameoption.appendChild(gameoptioninner);
         dropdown.appendChild(gameoption);
-        margincount = margincount + 5;
 };
 
 const mods = document.getElementById("modsbox");

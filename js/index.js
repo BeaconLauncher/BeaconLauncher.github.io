@@ -183,18 +183,6 @@ function generateprofile(game) {
 // Generate Game Options
 const dropdown = document.getElementById("dropdn");
 function generategames(path) {
-    if (localStorage.getItem("customlaunchers")) {
-        let gamepath;
-        if (path === "./assets/json/base.json") {gamepath = "basegame"};
-        if (path === "./assets/json/modded.json") {gamepath = "moddedgame"};
-        if (path === "./assets/json/assisted.json") {gamepath = "assisted"};
-
-        JSON.parse(localStorage.getItem("customlaunchers")).forEach((launcher) => {
-            let game = JSON.parse(localStorage.getItem("c" + launcher));
-            if (game.custom != gamepath) {return};
-            generatelauncheroptions(path, game, "");
-        });
-    };
     fetch(path).then((response) => response.json()).then((data) => {
         let gamepath;
         if (path === "./assets/json/base.json") {
@@ -213,6 +201,17 @@ function generategames(path) {
         data.forEach((game) => {
             generatelauncheroptions(path, game, gamepath);
         });
+        if (localStorage.getItem("customlaunchers")) {
+            let custompath;
+            if (path === "./assets/json/base.json") {custompath = "basegame"};
+            if (path === "./assets/json/modded.json") {custompath = "moddedgame"};
+            if (path === "./assets/json/assisted.json") {custompath = "assisted"};
+            JSON.parse(localStorage.getItem("customlaunchers")).forEach((launcher) => {
+                let game = JSON.parse(localStorage.getItem("c" + launcher));
+                if (game.custom != custompath) {return};
+                generatelauncheroptions(path, game, "");
+            });
+        };
     });
 };
 

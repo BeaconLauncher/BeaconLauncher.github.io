@@ -80,7 +80,8 @@
        "title": "EaglercraftL 1.9.4",
        "version": "1.9.4",
        "icon": "./assets/images/mc-icons/chorus-flower.png",
-       "link": "./mc/1.9.4/"
+       "link": "./mc/1.9.4/",
+       "active": false
     },
     {
        "title": "Eaglerforge",
@@ -150,14 +151,6 @@
        "version": "1.8.8-v4.5-u34",
        "icon": "./assets/images/mc-icons/skull.png",
        "link": "./mc/shadowclient/",
-       "active": false,
-       "download": false
-    },
-    {
-       "title": "Starlike Client",
-       "version": "1.8.8-v0.4.2",
-       "icon": "./assets/images/icons/starlike.png",
-       "link": "./mc/starlikeclient/",
        "active": false,
        "download": false
     },

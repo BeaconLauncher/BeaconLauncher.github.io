@@ -1227,9 +1227,9 @@ hr {
     left: 1vw;
     bottom: 4.5vw;
     width: 27vw;
-    max-height: 35vw;
+    max-height: 40vw;
     display: flex;
-    flex-direction: column;
+    flex-direction: column-reverse;
     overflow-y: auto;
     overflow-x: hidden;
     z-index: 999;

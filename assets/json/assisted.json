@@ -28,10 +28,17 @@
        "active": true
     },
     {
-		"title": "MCPE",
+		"title": "MCPE 0.6.1",
 		"version": "a0.6.1",
 		"icon": "./assets/images/mc-icons/grass.png",
 		"link": "./mc/MCPE",
+		"active": true
+	},
+	{
+		"title": "MCPE 0.1.0",
+		"version": "a0.1.0",
+		"icon": "./assets/images/mc-icons/grass.png",
+		"link": "./mc/MCPE-0.1.0",
 		"active": true
 	}
  ]

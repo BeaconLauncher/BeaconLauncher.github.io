@@ -210,7 +210,6 @@ function generategames(path) {
             gamepath = JSON.parse(localStorage.getItem("assisted"));
         };
         while (dropdown.firstChild) {dropdown.removeChild(dropdown.firstChild)};
-        data.reverse()
         data.forEach((game) => {
             generatelauncheroptions(path, game, gamepath);
         });

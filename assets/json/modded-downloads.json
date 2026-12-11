@@ -21,6 +21,13 @@
        "link": "./mc/eclipse/"
     },
     {
+       "title": "Aether Client WASM",
+       "version": "1.14.4-wasm",
+       "type": "wasm",
+       "icon": "./assets/images/mc-icons/aether-grass.png",
+       "link": "./mc/Aether/"
+    },
+    {
        "title": "Larp Client WASM",
        "version": "1.14.4-u1-wasm",
        "type": "wasm",

@@ -35,7 +35,7 @@
        "active": false
     },
     {
-       "title": "Aether Mod WASM",
+       "title": "Aether Client WASM",
        "version": "1.14.4-wasm",
        "icon": "./assets/images/mc-icons/aether-grass.png",
        "link": "./mc/Aether/",

@@ -94,11 +94,11 @@ else {
 const stealth = localStorage.getItem("stealth")
 let mctheme = localStorage.getItem("mcthemed")
 if (mctheme) {
-	document.getElementById("webEaglercraftText").innerHTML = " EAGLERCRAFT : "
-	document.getElementById("moddedEaglercraftText").innerHTML = " EAGLERCRAFT : "
-	document.getElementById("assistedEaglercraftText").innerHTML = " EAGLERCRAFT : "
-	document.getElementById("serverEaglercraftText").innerHTML = " EAGLERCRAFT : "
-	document.getElementById("packsEaglercraftText").innerHTML = " EAGLERCRAFT : "
+	document.getElementById("webEaglercraftText").innerHTML = " MINECRAFT : "
+	document.getElementById("moddedEaglercraftText").innerHTML = " MINECRAFT : "
+	document.getElementById("assistedEaglercraftText").innerHTML = " MINECRAFT : "
+	document.getElementById("serverEaglercraftText").innerHTML = " MINECRAFT : "
+	document.getElementById("packsEaglercraftText").innerHTML = " MINECRAFT : "
 }
 const stealthmodebox = document.getElementById("stealthmode");
 document.getElementById("musicbtn").checked = localStorage.getItem("music") === "true"

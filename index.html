@@ -67,35 +67,35 @@
         <div onclick="webedition()" id="gtabs2" class="sidebarOptions selected">
             <img src="./assets/images/sidebar/i-web.png">
             <div class="gTabsText">
-                <p class="eaglercraftText"> EAGLERCRAFT : </p>
+                <p id="webEaglercraftText" class="eaglercraftText"> EAGLERCRAFT : </p>
                 <p>Vanilla </p>
             </div>
         </div>
         <div onclick="moddededition()" id="gtabs3" class="sidebarOptions">
             <img src="./assets/images/sidebar/i-modded.png">
             <div class="gTabsText">
-                <p class="eaglercraftText"> EAGLERCRAFT : </p>
+                <p id="moddedEaglercraftText" class="eaglercraftText"> EAGLERCRAFT : </p>
                 <p>Modded Editions </p>
             </div>
         </div>
         <div onclick="eaglercontrols()" id="gtabs4" class="sidebarOptions">
             <img src="./assets/images/sidebar/i-controls.png">
             <div class="gTabsText">
-                <p class="eaglercraftText"> EAGLERCRAFT : </p>
+                <p id="assistedEaglercraftText" class="eaglercraftText"> EAGLERCRAFT : </p>
                 <p>Mobile/Controller </p>
             </div>
         </div>
         <div onclick="serversmenu()" id="gtabs7" class="sidebarOptions">
             <img src="./assets/images/sidebar/i-servers.png">
             <div class="gTabsText">
-                <p class="eaglercraftText"> EAGLERCRAFT : </p>
+                <p id="serverEaglercraftText" class="eaglercraftText"> EAGLERCRAFT : </p>
                 <p>Servers </p>
             </div>
 		</div>
 		<div onclick="packsmenu()" id="gtabs8" class="sidebarOptions">
             <img src="./assets/images/sidebar/i-packs.png">
             <div class="gTabsText">
-                <p class="eaglercraftText"> EAGLERCRAFT : </p>
+                <p id="packsEaglercraftText"class="eaglercraftText"> EAGLERCRAFT : </p>
                 <p>Resource Packs </p>
             </div>
 		</div>
@@ -105,7 +105,7 @@
         <div id="gtabs6" class="sidebarOptions sidebarBottom" onclick="settingsmenu()">
             <img src="./assets/images/sidebar/m-settings.png"><div class="gTabsText"><p> Settings</p></div>
         </div>
-        <div class="launcherVersion"><p>v1.6.5</p></div>
+        <div class="launcherVersion"><p>v1.6.6</p></div>
     </div>
     <div class="mainPage">
         <div class="gameHeader">
@@ -301,6 +301,7 @@
                 </div>
                 <p class="bolded settingstitle">APPEARANCE</p>
                 <p class="settingsdesc">Theme</p>
+                <div class="settingoption"><input id="mcthemebtn" class="settingsbox" type="checkbox" onchange="setmctheme()"><p>Minecraft themed</p></div>
                 <div class="settingcards">
                     <div class="settingcard compact" data-themename="default" onclick="settheme('default')"><span class="themedot" style="background: #008542;"></span><p class="bolded">Default</p></div>
                     <div class="settingcard compact" data-themename="redstone" onclick="settheme('redstone')"><span class="themedot" style="background: #b02a2a;"></span><p class="bolded">Redstone</p></div>
@@ -336,8 +337,8 @@
                 </div>
                 <hr>
                 <p class="bolded settingstitle">UI</p>
-                <p class="settingsdetails">v1.6.5</p>
-                <p class="settingsdetails">December 3st, 2026</p>
+                <p class="settingsdetails">v1.6.6</p>
+                <p class="settingsdetails">December 12th, 2026</p>
                 <hr>
                 <p class="bolded settingstitle">LEGAL AND CREDITS</p>
                 <p class="settingsdetails">This website is not affiliated with Mojang.</p>

@@ -93,7 +93,13 @@ else {
 };
 const stealth = localStorage.getItem("stealth")
 let mctheme = localStorage.getItem("mcthemed")
-if (mctheme) {setmctheme()}
+if (mctheme) {
+	document.getElementById("webEaglercraftText").innerHTML = " EAGLERCRAFT : "
+	document.getElementById("moddedEaglercraftText").innerHTML = " EAGLERCRAFT : "
+	document.getElementById("assistedEaglercraftText").innerHTML = " EAGLERCRAFT : "
+	document.getElementById("serverEaglercraftText").innerHTML = " EAGLERCRAFT : "
+	document.getElementById("packsEaglercraftText").innerHTML = " EAGLERCRAFT : "
+}
 const stealthmodebox = document.getElementById("stealthmode");
 document.getElementById("musicbtn").checked = localStorage.getItem("music") === "true"
 document.getElementById("mcthemebtn").checked = localStorage.getItem("mcthemed") === "true"

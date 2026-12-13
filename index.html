@@ -378,18 +378,35 @@
 	    <script src="./js/index.js"></script>
 	</template>
 	<script>
-		const vid = document.getElementById("intro")
-		const template = document.getElementById("page")
-		vid.addEventListener("playing", () => {
-			const clone = template.content.cloneNode(true);
-			document.body.appendChild(clone);	
-		});
-		if (localStorage.getItem("intro") === "false") {
-			console.log("intro skip")
-			vid.remove()
-			const clone = template.content.cloneNode(true);
-			document.body.appendChild(clone);
-		}
+		(function () {
+			const vid = document.getElementById("intro")
+			const template = document.getElementById("page")
+			const skipIntro = localStorage.getItem("intro") === "false"
+			let booted = false
+			function boot() {
+				if (booted) { return }
+				booted = true
+				if (skipIntro) {
+					vid.pause()
+					vid.remove()
+				}
+				document.body.appendChild(template.content.cloneNode(true))
+			}
+			if (skipIntro) {
+				boot()
+			} else {
+				if (vid.readyState >= 3 && !vid.paused) {
+					boot()
+				} else {
+					vid.addEventListener("playing", boot)
+				}
+				vid.addEventListener("error", () => {
+					vid.style.display = "none"
+					boot()
+				}, { once: true })
+				setTimeout(boot, 5000)
+			}
+		})()
 	</script>
 </body>
 </html>

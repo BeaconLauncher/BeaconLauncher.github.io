@@ -104,7 +104,7 @@ if (mctheme) {
 const stealthmodebox = document.getElementById("stealthmode");
 document.getElementById("musicbtn").checked = localStorage.getItem("music") === "true"
 document.getElementById("mcthemebtn").checked = localStorage.getItem("mcthemed") === "true"
-document.getElementById("introbtn").checked = localStorage.getItem("intro") === "true"
+document.getElementById("introbtn").checked = localStorage.getItem("intro") === "false"
 if (document.getElementById("musicbtn").checked === true) {
 	document.addEventListener("click", () => {
 		if (!musicplaying) {
@@ -126,7 +126,7 @@ if (localStorage.getItem("modslauncher")) {
 if (!localStorage.getItem("launchnewtab")) {
 	localStorage.setItem("music", false);
 	localStorage.setItem("mcthemed", false);
-	localStorage.setItem("intro", false);
+	localStorage.setItem("intro", true);
     localStorage.setItem("customlaunchers", "[]");
     localStorage.setItem("customlaunchersnumber", 0);
     localStorage.setItem("launcherpresets", true);
@@ -185,8 +185,8 @@ function setmctheme() {
 }
 
 function toggleintro() {
-	intro = !intro
-	localStorage.setItem("intro", intro)
+	intro = document.getElementById("introbtn").checked
+	localStorage.setItem("intro", !intro)
 }
 
 function generateprofile(game) {

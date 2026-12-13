@@ -4,6 +4,15 @@
     background: transparent;
 }
 
+#intro {
+    position: fixed;
+    inset: 0;
+    width: 100vw;
+    height: 100vh;
+    object-fit: cover;
+    z-index: 99999;
+}
+
 
 html {
     display: block;
@@ -288,14 +297,25 @@ hr {
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
-    position: absolute;
+    position: relative;;
     display: flex;
     width: 84vw;
     height: 84vh;
     justify-content: center;
 }
 
+#game-vid {
+	position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: 0;
+}
+
 #game-title {
+    position: relative;
+    z-index: 1;
 	filter: brightness(1) saturate(1) !important;
     width: 40vw;
     height: 6.5vw;

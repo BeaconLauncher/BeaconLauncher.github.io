@@ -8,6 +8,7 @@
         "type": "site",
         "notes": [
             "Added an option to toggle more Minecraft themed stuff",
+            "Added an intro to hide glitchy loading",
             "Removed herobrine"
         ]
     },	

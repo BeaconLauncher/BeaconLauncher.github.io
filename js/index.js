@@ -93,6 +93,7 @@ else {
 };
 const stealth = localStorage.getItem("stealth")
 let mctheme = localStorage.getItem("mcthemed")
+let intro = localStorage.getItem("intro")
 if (mctheme) {
 	document.getElementById("webEaglercraftText").innerHTML = " MINECRAFT : "
 	document.getElementById("moddedEaglercraftText").innerHTML = " MINECRAFT : "
@@ -103,6 +104,7 @@ if (mctheme) {
 const stealthmodebox = document.getElementById("stealthmode");
 document.getElementById("musicbtn").checked = localStorage.getItem("music") === "true"
 document.getElementById("mcthemebtn").checked = localStorage.getItem("mcthemed") === "true"
+document.getElementById("introbtn").checked = localStorage.getItem("intro") === "true"
 if (document.getElementById("musicbtn").checked === true) {
 	document.addEventListener("click", () => {
 		if (!musicplaying) {
@@ -112,12 +114,19 @@ if (document.getElementById("musicbtn").checked === true) {
 		}
 	})
 }
+try {
+	document.getElementById("intro").addEventListener("ended", () => {
+		document.getElementById("intro").style.display = "none"
+	})
+} catch {}
+
 let modslauncher
 if (localStorage.getItem("modslauncher")) {
     modslauncher = JSON.parse(localStorage.getItem("modslauncher"))};
 if (!localStorage.getItem("launchnewtab")) {
 	localStorage.setItem("music", false);
 	localStorage.setItem("mcthemed", false);
+	localStorage.setItem("intro", false);
     localStorage.setItem("customlaunchers", "[]");
     localStorage.setItem("customlaunchersnumber", 0);
     localStorage.setItem("launcherpresets", true);
@@ -173,6 +182,11 @@ function setmctheme() {
 		document.getElementById("packsEaglercraftText").innerHTML = " MINECRAFT : "
 	}
 	localStorage.setItem("mcthemed", mctheme)
+}
+
+function toggleintro() {
+	intro = !intro
+	localStorage.setItem("intro", intro)
 }
 
 function generateprofile(game) {
@@ -1246,7 +1260,7 @@ function webedition(){
     resetTabSelected();
     generateprofile(1);
     generatelaunchers(launcher);
-    document.getElementById('game-bg').style.backgroundImage = 'url(./assets/images/web-edition.png)';
+    document.getElementById('game-bg').style.backgroundImage = 'url(./assets/images/web-edition.gif)';
     if (mctheme === "true") {
 		document.getElementById('game-title').src = './assets/images/mc-web-title.png';	
 		document.getElementById('gameedition').innerHTML = 'MINECRAFT JAVA EDITION';
@@ -1254,6 +1268,7 @@ function webedition(){
 		document.getElementById('game-title').src = './assets/images/web-title.png';
 		document.getElementById('gameedition').innerHTML = 'EAGLERCRAFT WEB EDITION';
 	}
+	document.getElementById("game-vid").style.display = "flex"
     document.getElementById('header7').style.display = 'none';
     document.getElementById('header8').style.display = 'none';
     document.getElementById('header9').style.display = 'none';
@@ -1277,6 +1292,7 @@ function moddededition(){
 		document.getElementById('game-title').src = './assets/images/modded-title.png';
 		document.getElementById('gameedition').innerHTML = 'EAGLERCRAFT MODDED EDITION';
 	}
+	document.getElementById("game-vid").style.display = "none"
     document.getElementById('header7').style.display = 'none';
     document.getElementById('header8').style.display = 'none';
     document.getElementById('header9').style.display = 'none';
@@ -1300,6 +1316,7 @@ function eaglercontrols(){
 		document.getElementById('game-title').src = './assets/images/controls-title.png';
 		document.getElementById('gameedition').innerHTML = 'EAGLERCRAFT MOBILE/CONTROLLER';
 	}
+	document.getElementById("game-vid").style.display = "none"
     document.getElementById('header2').style.display = 'none';
     document.getElementById('header7').style.display = 'none';
     document.getElementById('header8').style.display = 'none';

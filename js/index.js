@@ -94,7 +94,7 @@ else {
 const stealth = localStorage.getItem("stealth")
 let mctheme = localStorage.getItem("mcthemed")
 let intro = localStorage.getItem("intro")
-if (mctheme) {
+if (mctheme === "true") {
 	document.getElementById("webEaglercraftText").innerHTML = " MINECRAFT : "
 	document.getElementById("moddedEaglercraftText").innerHTML = " MINECRAFT : "
 	document.getElementById("assistedEaglercraftText").innerHTML = " MINECRAFT : "

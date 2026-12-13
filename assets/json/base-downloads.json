@@ -1,13 +1,20 @@
 [
  {
   "title": "Latest release WASM",
+  "version": "26.4-beta-wasm",
+  "type": "wasm",
+  "icon": "./assets/images/mc-icons/ice-bricks-wasm.png",
+  "link": "./mc/26.4-wasm/"
+ },
+ {
+  "title": "Previous release WASM",
   "version": "26.3-beta-wasm ",
   "type": "wasm",
   "icon": "./assets/images/mc-icons/poplar-log-wasm.png",
   "link": "./mc/26.3-wasm/"
  },
  {
-  "title": "Previous release WASM",
+  "title": "Eaglercraft 26.2 WASM",
   "version": "26.2-beta-wasm",
   "type": "wasm",
   "icon": "./assets/images/mc-icons/sulfur-cube-wasm.png",

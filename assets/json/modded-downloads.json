@@ -1,4 +1,10 @@
-[    	
+[	{
+       "title": "Modded 26.3 WASM",
+       "version": "26.3-wasm",
+       "type": "wasm",
+       "icon": "./assets/images/mc-icons/poplar-log-wasm.png",
+       "link": "./mc/modded-26.3"
+    },
 	{
        "title": "Chromium Client WASM",
        "type": "wasm",

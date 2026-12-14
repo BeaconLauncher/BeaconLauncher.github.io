@@ -9,21 +9,6 @@ function getJSON(url) {
 }
 
 // Not Added Feature
-function errorNA(text) {
-    clearTimeout()
-    document.getElementById('sorry').innerHTML = "Sorry!"
-    document.getElementById('errortext').innerHTML = "The " + text + " feature hasn't been made yet."
-    document.getElementById('naerror').style.display = 'block';
-    setTimeout(function(){
-        document.getElementById('naerror').classList.add('zoom-out');
-    }, 3000);
-    setTimeout(function(){
-        document.getElementById('naerror').classList.remove('zoom-out');
-        document.getElementById('naerror').style.display = 'none';
-        document.getElementById('errortext').innerHTML = "This feature hasn't been made yet."
-    }, 3200);
-}
-
 function dontForgetThePizza(alttext) {
     clearTimeout()
     document.getElementById('sorry').innerHTML = "HEY!"
@@ -532,8 +517,7 @@ function newpack(data) {
     const installationscreenfooterhr = document.createElement("hr");
     const installationscreenfooterbuttons = document.createElement("div");
     installationscreenfooterbuttons.className = "newinstallationfooterbuttons";
-    console.log(installationscreendesc.value)
-    installationscreenfooterbuttons.innerHTML = `<div id="newinstallationcancel" class="classicbutton" onclick="closenotescreen();"><p class="bolded">Cancel</p></div><div id="newinstallationsave" class="greenbutton classicbutton" onclick="console.log(${installationscreendesc.value})"><p class="bolded">Save</p></div>`;
+    installationscreenfooterbuttons.innerHTML = `<div id="newinstallationcancel" class="classicbutton" onclick="closenotescreen();"><p class="bolded">Cancel</p></div><div id="newinstallationsave" class="greenbutton classicbutton"><p class="bolded">Save</p></div>`;
     installationscreenheader.prepend(installationscreenheadertitle);
     installationscreenfooter.appendChild(installationscreenfooterhr);
     installationscreenfooter.appendChild(installationscreenfooterbuttons);
@@ -576,8 +560,6 @@ async function fetchaddpack(pack, desc, links) {
   );
 
   const result = await response.json();
-  console.log(response.status, result);
-  console.log(pack, desc);
   closenotescreen();
   return result;
 }

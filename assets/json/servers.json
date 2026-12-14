@@ -82,7 +82,7 @@
 "title": "ArchMC",
 "version": "1.8.8, 1.12.2 & 26.3",
 "description": "The most popular server for Eaglercraft",
-"ip": "wss://MC.arch.lol",
+"ip": "wss://arch.mc",
 "icon": "server-icons/archmc.png",
 "type": "other",
 "notes": [
@@ -199,6 +199,196 @@
 "PvP Practice",
 "GenPvP",
 "Creative mode"
+]
+},
+{
+"title": "TuffNET",
+"version": "Multi-version (see server)",
+"description": "Eaglercraft server offering Semi-Anarchy, OneBlock, SMP and Duels",
+"ip": "wss://tuffest.org",
+"icon": "server-icons/tuffnet.png",
+"type": "other",
+"notes": [
+"Semi-Anarchy",
+"OneBlock",
+"SMP",
+"Duels"
+]
+},
+{
+"title": "Zentic Network",
+"version": "Multi-version (see server)",
+"description": "Eaglercraft server offering Bedwars, Duels, Skywars and Crystal FFA",
+"ip": "wss://zentic.cc",
+"icon": "server-icons/zenticnetwork.png",
+"type": "other",
+"notes": [
+"Bedwars",
+"Duels",
+"Skywars",
+"Crystal FFA"
+]
+},
+{
+"title": "Clever-Teaching",
+"version": "Multi-version (see server)",
+"description": "Eaglercraft server offering Lifesteal, Crystal PvP, Prisons and Survival",
+"ip": "wss://clever-teaching.com",
+"icon": "server-icons/cleverteaching.png",
+"type": "other",
+"notes": [
+"Lifesteal",
+"Crystal PvP",
+"Prisons",
+"Survival"
+]
+},
+{
+"title": "xenaMC",
+"version": "Multi-version (see server)",
+"description": "Eaglercraft server offering Survival, KitPvP and Minigames",
+"ip": "wss://xena.wtf",
+"icon": "server-icons/xenamc.png",
+"type": "other",
+"notes": [
+"Survival",
+"KitPvP",
+"Minigames"
+]
+},
+{
+"title": "SME MC",
+"version": "Multi-version (see server)",
+"description": "Eaglercraft server offering Survival, Duels, Bedwars and OneBlock",
+"ip": "wss://play.sme-mc.us",
+"icon": "server-icons/smemc.png",
+"type": "other",
+"notes": [
+"Survival",
+"Duels",
+"Bedwars",
+"OneBlock"
+]
+},
+{
+"title": "WanderwoodSMP",
+"version": "Multi-version (see server)",
+"description": "Eaglercraft server offering Lifesteal SMP, KitPvP, Bedwars and Anarchy",
+"ip": "wss://wanderwoodsmp.com",
+"icon": "server-icons/wanderwoodsmp.png",
+"type": "other",
+"notes": [
+"Lifesteal SMP",
+"KitPvP",
+"Bedwars",
+"Anarchy"
+]
+},
+{
+"title": "FKAS Survival",
+"version": "Multi-version (see server)",
+"description": "Eaglercraft server offering Lifesteal, Economy, Minigames and OneBlock",
+"ip": "wss://fkas.online",
+"icon": "server-icons/fkassurvival.png",
+"type": "other",
+"notes": [
+"Lifesteal",
+"Economy",
+"Minigames",
+"OneBlock"
+]
+},
+{
+"title": "ZythMC",
+"version": "Multi-version (see server)",
+"description": "Eaglercraft server offering OneBlock, Bedwars and Survival",
+"ip": "wss://mc.zyth.me",
+"icon": "server-icons/zythmc.png",
+"type": "other",
+"notes": [
+"OneBlock",
+"Bedwars",
+"Survival"
+]
+},
+{
+"title": "GG SMP",
+"version": "Multi-version (see server)",
+"description": "Eaglercraft server offering Towny, MMORPG, Economy and Survival",
+"ip": "wss://ggsmp.net",
+"icon": "server-icons/ggsmp.png",
+"type": "other",
+"notes": [
+"Towny",
+"MMORPG",
+"Economy",
+"Survival"
+]
+},
+{
+"title": "Nulls World",
+"version": "Multi-version (see server)",
+"description": "Eaglercraft server offering Survival, Duels, Pillars of Fortune and OneBlock",
+"ip": "wss://nullsworld.net",
+"icon": "server-icons/nullsworld.png",
+"type": "other",
+"notes": [
+"Survival",
+"Duels",
+"Pillars of Fortune",
+"OneBlock"
+]
+},
+{
+"title": "Roste SMP",
+"version": "Multi-version (see server)",
+"description": "Eaglercraft server offering Survival, PvP and Economy",
+"ip": "wss://play.rostesmp.com",
+"icon": "server-icons/rostesmp.png",
+"type": "other",
+"notes": [
+"Survival",
+"PvP",
+"Economy"
+]
+},
+{
+"title": "StrengthNetwork",
+"version": "Multi-version (see server)",
+"description": "Eaglercraft server offering Survival, PvP and Economy",
+"ip": "wss://strengthnetwork.org",
+"icon": "server-icons/strengthnetwork.png",
+"type": "other",
+"notes": [
+"Survival",
+"PvP",
+"Economy"
+]
+},
+{
+"title": "WebMC",
+"version": "Multi-version (see server)",
+"description": "Eaglercraft server offering OneBlock, Skyblock and Economy",
+"ip": "wss://play.webmc.fun",
+"icon": "server-icons/webmc.png",
+"type": "other",
+"notes": [
+"OneBlock",
+"Skyblock",
+"Economy"
+]
+},
+{
+"title": "Dumb Survival X",
+"version": "Multi-version (see server)",
+"description": "Eaglercraft server offering Survival, PvP and Skyblock",
+"ip": "wss://mc.dssx.us",
+"icon": "server-icons/dumbsurvivalx.png",
+"type": "other",
+"notes": [
+"Survival",
+"PvP",
+"Skyblock"
 ]
 }
 ]

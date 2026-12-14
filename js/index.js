@@ -986,12 +986,15 @@ function generatedownloads() {
 
 
 const servers = document.getElementById("serversbox");
+let serversRenderToken = 0;
 function generateservers() {
+	const token = ++serversRenderToken;
 	document.getElementById("versionsremove").style.display = "flex";
 	document.getElementById("addpack").style.display = "none";
 	document.getElementById("hidebr").style.display = "none";
 	while (servers.firstChild) {servers.removeChild(servers.firstChild)};
     getJSON("./assets/json/servers.json").then((data) => {
+        if (token !== serversRenderToken) return;
     	shuffle(data)
         data.forEach((server) => {
             const serverdiv = document.createElement("div");
@@ -1063,11 +1066,13 @@ function generateservers() {
     });
 };
 function generatepacks() {
+	const token = ++serversRenderToken;
 	while (servers.firstChild) {servers.removeChild(servers.firstChild)};
 	document.getElementById("versionsremove").style.display = "none";
 	document.getElementById("addpack").style.display = "flex";
 	document.getElementById("hidebr").style.display = "flex";
     fetch("https://resource-packs.dutchducksdevelopment.workers.dev/items").then((response) => response.json()).then((data) => {
+        if (token !== serversRenderToken) return;
     	shuffle(data)
         data.forEach((server) => {
             const serverdiv = document.createElement("div");

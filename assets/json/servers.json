@@ -63,7 +63,7 @@
 ]
 },
 {
-"title": "KypticMC",
+"title": "KrypticMC",
 "version": "1.8.8 & 1.12.2",
 "description": "High-quality Minecraft network with advanced anticheat",
 "ip": "wss://krypticmc.net",
@@ -203,7 +203,7 @@
 },
 {
 "title": "TuffNET",
-"version": "1.8.8, 1.12.2 & 1.20.6",
+"version": "1.8.8 & 1.12.2",
 "description": "Eaglercraft server offering Semi-Anarchy, OneBlock, SMP and Duels",
 "ip": "wss://tuffest.org",
 "icon": "server-icons/tuffnet.png",
@@ -217,7 +217,7 @@
 },
 {
 "title": "Zentic Network",
-"version": "1.8.8, 1.12.2 & 1.20.6",
+"version": "1.8.8 & 1.12.2",
 "description": "Eaglercraft server offering Bedwars, Duels, Skywars and Crystal FFA",
 "ip": "wss://zentic.cc",
 "icon": "server-icons/zenticnetwork.png",
@@ -231,7 +231,7 @@
 },
 {
 "title": "Clever-Teaching",
-"version": "1.8.8, 1.12.2 & 1.20.6",
+"version": "1.8.8",
 "description": "Eaglercraft server offering Lifesteal, Crystal PvP, Prisons and Survival",
 "ip": "wss://clever-teaching.com",
 "icon": "server-icons/cleverteaching.png",
@@ -245,7 +245,7 @@
 },
 {
 "title": "xenaMC",
-"version": "1.8.8, 1.12.2 & 1.20.6",
+"version": "1.8.8",
 "description": "Eaglercraft server offering Survival, KitPvP and Minigames",
 "ip": "wss://xena.wtf",
 "icon": "server-icons/xenamc.png",
@@ -258,7 +258,7 @@
 },
 {
 "title": "SME MC",
-"version": "1.8.8, 1.12.2 & 1.20.6",
+"version": "1.8.8 & 1.12.2",
 "description": "Eaglercraft server offering Survival, Duels, Bedwars and OneBlock",
 "ip": "wss://play.sme-mc.us",
 "icon": "server-icons/smemc.png",
@@ -272,7 +272,7 @@
 },
 {
 "title": "WanderwoodSMP",
-"version": "1.8.8, 1.12.2 & 1.20.6",
+"version": "1.12.2 & 26.2",
 "description": "Eaglercraft server offering Lifesteal SMP, KitPvP, Bedwars and Anarchy",
 "ip": "wss://wanderwoodsmp.com",
 "icon": "server-icons/wanderwoodsmp.png",
@@ -286,7 +286,7 @@
 },
 {
 "title": "FKAS Survival",
-"version": "1.8.8, 1.12.2 & 1.20.6",
+"version": "1.8.8 & 1.12.2",
 "description": "Eaglercraft server offering Lifesteal, Economy, Minigames and OneBlock",
 "ip": "wss://fkas.online",
 "icon": "server-icons/fkassurvival.png",
@@ -300,7 +300,7 @@
 },
 {
 "title": "ZythMC",
-"version": "1.8.8, 1.12.2 & 1.20.6",
+"version": "1.8.8 & 1.12.2",
 "description": "Eaglercraft server offering OneBlock, Bedwars and Survival",
 "ip": "wss://mc.zyth.me",
 "icon": "server-icons/zythmc.png",
@@ -313,7 +313,7 @@
 },
 {
 "title": "GG SMP",
-"version": "1.8.8, 1.12.2 & 1.20.6",
+"version": "1.8.8 & 1.12.2",
 "description": "Eaglercraft server offering Towny, MMORPG, Economy and Survival",
 "ip": "wss://ggsmp.net",
 "icon": "server-icons/ggsmp.png",
@@ -327,7 +327,7 @@
 },
 {
 "title": "Nulls World",
-"version": "1.8.8, 1.12.2 & 1.20.6",
+"version": "1.8.8 & 1.12.2",
 "description": "Eaglercraft server offering Survival, Duels, Pillars of Fortune and OneBlock",
 "ip": "wss://nullsworld.net",
 "icon": "server-icons/nullsworld.png",
@@ -367,7 +367,7 @@
 },
 {
 "title": "WebMC",
-"version": "1.8.8, 1.12.2 & 1.20.6",
+"version": "1.8.8, 1.12.2 & 26.2",
 "description": "Eaglercraft server offering OneBlock, Skyblock and Economy",
 "ip": "wss://play.webmc.fun",
 "icon": "server-icons/webmc.png",
@@ -380,7 +380,7 @@
 },
 {
 "title": "Dumb Survival X",
-"version": "1.8.8, 1.12.2 & 1.20.6",
+"version": "1.8.8 & 1.12.2",
 "description": "Eaglercraft server offering Survival, PvP and Skyblock",
 "ip": "wss://mc.dssx.us",
 "icon": "server-icons/dumbsurvivalx.png",

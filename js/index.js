@@ -1096,7 +1096,7 @@ function generatepacks() {
                 logoimgdiv.className = "logoimgdiv";
                 const logoimg = document.createElement("img");
                 logoimg.className = "logoimg"
-                logoimg.src = "./assets/images/server-icons/" + shuffle2(colors)[1]
+                logoimg.src = "./assets/images/pack-icons/" + shuffle2(colors)[1]
 
                 serverscreenheader.prepend(serverscreenheadertitle);
                 serverscreendetails.appendChild(serverscreendescription);
@@ -1110,7 +1110,7 @@ function generatepacks() {
             });
 			let colors = ["archyverse.png", "carrotcraft.png", "clans.png", "galacticpvp.png", "heartsmp.png", "jaxxmc.png", "skeletonmc.png", "vanilla.png"]
             const serverimg = document.createElement("img");
-            serverimg.src = "./assets/images/server-icons/" + shuffle2(colors)[1];
+            serverimg.src = "./assets/images/pack-icons/" + shuffle2(colors)[1];
 
             const serverdetails = document.createElement("div");
             serverdetails.className = "bolded serverdetails";

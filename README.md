@@ -23,6 +23,7 @@
 <hr>
 
  ## Versions
+ __v1.6.6__ - Added a toggle to more Minecraft themed stuff, an Intro to hide glitchy loading, made the Vanilla background a looping video <br>
  __v1.6.5__ - Added 57 new versions and 53 offline versions <br>
  __v1.6.4__ - Added a second mod menu with mods from Eaglerinth <br>
  __v1.6.3__ - Added a resource pack menu where you can download or upload resource packs <br>

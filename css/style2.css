@@ -1045,7 +1045,7 @@ hr {
 .contributortile {
     display: flex;
     gap: 1vw;
-    width: 56vh;
+    width: 60vh;
     height: 28vh;
     background-color: var(--ui-contributors);
     border: 0.1vw solid var(--ui-contributors-secondary);
@@ -1100,7 +1100,7 @@ hr {
 .credittile {
     display: flex;
     gap: 1vw;
-    width: 56vh;
+    width: 60vh;
     height: 28vh;
     background-color: var(--ui-credits);
     border: 0.1vw solid var(--ui-credits-secondary);

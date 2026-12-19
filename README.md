@@ -28,27 +28,27 @@
  <summary>Click here to expand changelog</summary>
  
  
- __v1.6.6__ - Added a toggle to more Minecraft themed stuff, an Intro to hide glitchy loading, made the Vanilla background a looping video <br>
- __v1.6.5__ - Added 57 new versions and 53 offline versions <br>
- __v1.6.4__ - Added a second mod menu with mods from Eaglerinth <br>
- __v1.6.3__ - Added a resource pack menu where you can download or upload resource packs <br>
- __v1.6.2__ - Added themes, more open game options and ambient music <br>
- __v1.6.1__ - Added a stats tab <br>
- __v1.6.0__ - Made a proper offline app <br>
- __v1.5.5__ - Rebranded the launcher to Beacon Launcher <br>
- __v1.5.4__ - Added downloads tab where you can download offline .html files of some eaglercraft versions <br>
- __v1.5.3__ - Moved the entire repo to EaglerLauncher.github.io, Added a server screen and made the skin editor into its own tab<br>
- __v1.5.2__ - Added way more clients and some new modpacks to the launcher and updated some clients<br>
- __v1.5.1__ - Added customizable launcher options, credits, settings, more memory options, and updated code! (made by irv77)<br>
- __v1.5.0__ - Made the executable apps offline<br>
- __v1.4.3__ - Added executable apps for Linux, MacOS and Windows<br>
- __v1.4.2__ - Added TheCreationKing's Skin editor, Added Kone client and optimized code<br>
- __v1.4.1__ - Creation of Eagler launcher, removed a not working version of eaglercraft, renamed some things and added credits<br>
- __v1.4.0__ - Added News, bug fixes, and integrated mods!<br>
- __v1.3.1__ - Organized and updated code, added memory options, more games, installations, usernames, and faq screen!<br>
- __v1.2.0__ - Updated games.<br>
- __v1.1.0__ - Updated code and optimized!<br>
- __v1.0.0__ - Main code with future updates planned!
+    __v1.6.6__ - Added a toggle to more Minecraft themed stuff, an Intro to hide glitchy loading, made the Vanilla background a looping video <br>
+    __v1.6.5__ - Added 57 new versions and 53 offline versions <br>
+    __v1.6.4__ - Added a second mod menu with mods from Eaglerinth <br>
+    __v1.6.3__ - Added a resource pack menu where you can download or upload resource packs <br>
+    __v1.6.2__ - Added themes, more open game options and ambient music <br>
+    __v1.6.1__ - Added a stats tab <br>
+    __v1.6.0__ - Made a proper offline app <br>
+    __v1.5.5__ - Rebranded the launcher to Beacon Launcher <br>
+    __v1.5.4__ - Added downloads tab where you can download offline .html files of some eaglercraft versions <br>
+    __v1.5.3__ - Moved the entire repo to EaglerLauncher.github.io, Added a server screen and made the skin editor into its own tab<br>
+    __v1.5.2__ - Added way more clients and some new modpacks to the launcher and updated some clients<br>
+    __v1.5.1__ - Added customizable launcher options, credits, settings, more memory options, and updated code! (made by irv77)<br>
+    __v1.5.0__ - Made the executable apps offline<br>
+    __v1.4.3__ - Added executable apps for Linux, MacOS and Windows<br>
+    __v1.4.2__ - Added TheCreationKing's Skin editor, Added Kone client and optimized code<br>
+    __v1.4.1__ - Creation of Eagler launcher, removed a not working version of eaglercraft, renamed some things and added credits<br>
+    __v1.4.0__ - Added News, bug fixes, and integrated mods!<br>
+    __v1.3.1__ - Organized and updated code, added memory options, more games, installations, usernames, and faq screen!<br>
+    __v1.2.0__ - Updated games.<br>
+    __v1.1.0__ - Updated code and optimized!<br>
+    __v1.0.0__ - Main code with future updates planned!
  
  </details>
 

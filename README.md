@@ -49,7 +49,7 @@
  __v1.1.0__ - Updated code and optimized!<br>
  __v1.0.0__ - Main code with future updates planned!
  
- <details>
+ </details>
 
  <hr>
 

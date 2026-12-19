@@ -23,6 +23,10 @@
 <hr>
 
  ## Versions
+ 
+ <summary>Click here to expand changelog</summary>
+ 
+ 
  __v1.6.6__ - Added a toggle to more Minecraft themed stuff, an Intro to hide glitchy loading, made the Vanilla background a looping video <br>
  __v1.6.5__ - Added 57 new versions and 53 offline versions <br>
  __v1.6.4__ - Added a second mod menu with mods from Eaglerinth <br>
@@ -44,6 +48,8 @@
  __v1.2.0__ - Updated games.<br>
  __v1.1.0__ - Updated code and optimized!<br>
  __v1.0.0__ - Main code with future updates planned!
+ 
+ <details>
 
  <hr>
 

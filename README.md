@@ -24,6 +24,7 @@
 
  ## Versions
  
+ <details>
  <summary>Click here to expand changelog</summary>
  
  

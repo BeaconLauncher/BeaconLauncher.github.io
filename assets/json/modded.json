@@ -6,6 +6,13 @@
        "link": "./mc/modded-26.3",
        "active": true
     },
+    {
+       "title": "Horizon 26.3 WASM",
+       "version": "horizon-26.3-rust-wasm",
+       "icon": "./assets/images/icons/horizon.png",
+       "link": "./mc/horizon",
+       "active": true
+    },
 	{
        "title": "Chromium Client WASM",
        "version": "26.2-u1-wasm",

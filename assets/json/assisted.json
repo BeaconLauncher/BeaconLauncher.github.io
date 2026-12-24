@@ -1,5 +1,12 @@
 [
     {
+       "title": "Eaglercraft Bedrock WASM",
+       "version": "cronus-26.3-wasm",
+       "icon": "./assets/images/wiki-icons/bedrock-wasm.png",
+       "link": "https://cronus.colbster937.dev",
+       "active": true
+    },
+    {
        "title": "FlamedDogo's Mobile UI",
        "version": "1.8.8-v3.0.5b",
        "icon": "./assets/images/icons/dogos-mobile.png",

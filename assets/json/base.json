@@ -21,13 +21,6 @@
   "active": true
  },
  {
-  "title": "Eaglercraft Bedrock WASM",
-  "version": "cronus-26.3-wasm",
-  "icon": "./assets/images/wiki-icons/bedrock-wasm.png",
-  "link": "https://cronus.colbster937.dev",
-  "active": true
- },
- {
   "title": "26.1.2 WASM",
   "version": "26.1.2-wasm",
   "icon": "./assets/images/mc-icons/tiny-chicken-wasm.png",
@@ -39,6 +32,13 @@
   "version": "1.21.11-u1",
   "icon": "./assets/images/mc-icons/nautilus-armor.png",
   "link": "./mc/1.21.11/",
+  "active": false
+ },
+ {
+  "title": "Eaglercraft 1.21.11 WASM",
+  "version": "1.21.11-u1-wasm",
+  "icon": "./assets/images/mc-icons/nautilus-armor-wasm.png",
+  "link": "./mc/1.21.11-wasm/",
   "active": false
  },
  {

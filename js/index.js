@@ -1259,10 +1259,10 @@ function webedition(){
     generatelaunchers(launcher);
     document.getElementById('game-bg').style.backgroundImage = 'url(./assets/images/web-edition.gif)';
     if (mctheme === "true") {
-		document.getElementById('game-title').src = './assets/images/mc-web-title.png';	
+		document.getElementById('game-title').src = './assets/images/mc-winter-web.png';
 		document.getElementById('gameedition').innerHTML = 'MINECRAFT JAVA EDITION';
 	} else if (mctheme === "false") {
-		document.getElementById('game-title').src = './assets/images/web-title.png';
+		document.getElementById('game-title').src = './assets/images/winter-web.png';
 		document.getElementById('gameedition').innerHTML = 'EAGLERCRAFT WEB EDITION';
 	}
 	document.getElementById("game-vid").style.display = "flex"
@@ -1283,10 +1283,10 @@ function moddededition(){
     generatelaunchers(launcher);
     document.getElementById('game-bg').style.backgroundImage = 'url(./assets/images/modded-edition.jpg)';
     if (mctheme === "true") {
-		document.getElementById('game-title').src = './assets/images/mc-modded-title.png';	
+		document.getElementById('game-title').src = './assets/images/mc-winter-modded.png';
 		document.getElementById('gameedition').innerHTML = 'MINECRAFT MODDED EDITION';
 	} else {
-		document.getElementById('game-title').src = './assets/images/modded-title.png';
+		document.getElementById('game-title').src = './assets/images/winter-modded.png';
 		document.getElementById('gameedition').innerHTML = 'EAGLERCRAFT MODDED EDITION';
 	}
 	document.getElementById("game-vid").style.display = "none"
@@ -1307,10 +1307,10 @@ function eaglercontrols(){
     generatelaunchers(launcher);
     document.getElementById('game-bg').style.backgroundImage = 'url(./assets/images/controls-edition.jpg)';
     if (mctheme === "true") {
-		document.getElementById('game-title').src = './assets/images/mc-controls-title.png';	
+		document.getElementById('game-title').src = './assets/images/mc-winter-controls.png';
 		document.getElementById('gameedition').innerHTML = 'MINECRAFT MOBILE/CONTROLLER';
 	} else {
-		document.getElementById('game-title').src = './assets/images/controls-title.png';
+		document.getElementById('game-title').src = './assets/images/winter-controls.png';
 		document.getElementById('gameedition').innerHTML = 'EAGLERCRAFT MOBILE/CONTROLLER';
 	}
 	document.getElementById("game-vid").style.display = "none"

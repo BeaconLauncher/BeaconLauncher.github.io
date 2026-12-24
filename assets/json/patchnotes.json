@@ -1,5 +1,20 @@
 [  	 
 	{
+        "title": "Site update: Christmassss",
+        "version": "v1.6.7",
+        "description": "Added snowflakes and christmas themed intro and title",
+        "date": "December 24th, 2026",
+        "icon": "/mc-icons/christmas-chest.gif",
+        "type": "site",
+        "notes": [
+            "Added Christmas intro (KirbystoriesMC)",
+            "Added snowflakes overlay (KirvystoriesMC)",
+            "Made titles snowy",
+            "Added 3 new versions including horizon",
+            "Removed herobrine"
+        ]
+    },
+	{
         "title": "Site update: Minecraft Theme",
         "version": "v1.6.6",
         "description": "Added an option to make the launcher more Minecraft themed",
@@ -12,7 +27,7 @@
             "Made the vanilla background a looping video",
             "Removed herobrine"
         ]
-    },	
+    },
 	{
         "title": "Site update: Add 57 new versions",
         "version": "v1.6.5",

@@ -42,10 +42,10 @@
   "active": false
  },
  {
-  "title": "Eaglercraft 1.21.11 WASM",
-  "version": "1.21.11-u1-wasm",
-  "icon": "./assets/images/mc-icons/nautilus-armor-wasm.png",
-  "link": "./mc/1.21.11-wasm/",
+  "title": "Eaglercraft 1.21.1 WASM",
+  "version": "1.21.1-u1-wasm",
+  "icon": "./assets/images/mc-icons/copper-bulb.png",
+  "link": "./mc/1.21.1/",
   "active": false
  },
  {

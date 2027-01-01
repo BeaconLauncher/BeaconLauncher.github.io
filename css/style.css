@@ -226,6 +226,19 @@ hr {
 #gtabs7 img {width: 2.5vw;}
 #gtabs5 img, #gtabs6 img {width: 2vw;}
 
+.sidebarDouble {
+    display: flex;
+}
+
+.sidebarDouble .sidebarOptions {
+    flex: 1;
+    padding-left: 0;
+    justify-content: center;
+    gap: 0.5vw;
+}
+
+#gtabs1 img, #gtabsChat img {width: 2.5vw;}
+
 .eaglercraftText {
     font-size: 1.1vw;
 }

@@ -1,4 +1,17 @@
-[  	 
+[
+	{
+        "title": "Hotfix: No more Christmassss ):",
+        "version": "v1.6.71",
+        "description": "Removed christmas cosmetic features",
+        "date": "January 1st, 2027",
+        "icon": "/mc-icons/christmas-chest.gif",
+        "type": "hotfix",
+        "notes": [
+            "Removed the christmas stuff",
+            "Added new default intro (KirbystoriesMC)",
+            "Removed herobrine"
+        ]
+    },
 	{
         "title": "Site update: Christmassss",
         "version": "v1.6.7",

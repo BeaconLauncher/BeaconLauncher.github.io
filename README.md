@@ -13,7 +13,7 @@
 > - The server list
 > - Backend servers/workers
 > - Porting Eaglercraft versions from gx launcher
-> - Porting features from StarlightGG
+> - Porting features from NovaGGX
 > - Debugging
 
 <hr>
@@ -27,7 +27,7 @@
  <details>
  <summary>Click here to expand changelog</summary>
  
- 
+   __v.1.6.7__ - Made temporary christmas stuff
     __v1.6.6__ - Added a toggle to more Minecraft themed stuff, an Intro to hide glitchy loading, made the Vanilla background a looping video <br>
     __v1.6.5__ - Added 57 new versions and 53 offline versions <br>
     __v1.6.4__ - Added a second mod menu with mods from Eaglerinth <br>
@@ -98,11 +98,14 @@
 - Added many new clients and modpacks into the launcher
 - Added servers screen, downloads screen, resource packs screen and stats screen
 
-### StarlightGG:
+### NovaGGX:
 - Ported settings and themes from gx-launcher
 
 ### TheCreationKing:
 - Made the skin editor
+
+### KirbystoriesMC:
+- Made intro
 
 <hr>
 
